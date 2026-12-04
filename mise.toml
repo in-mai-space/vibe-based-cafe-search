@@ -14,6 +14,18 @@ run = "uv run cafe data download"
 description = "Check row counts and that IDs link up across files"
 run = "uv run cafe data check"
 
+[tasks.sample-random-sentences]
+description = "Pick 50 random sentences into labels/test_set/random_sentences.csv"
+run = "uv run cafe labels sample-random"
+
+[tasks.sample-lexicon-sentences]
+description = "Pick 50 sentences containing a lexicon term into labels/test_set/lexicon_sentences.csv"
+run = "uv run cafe labels sample-lexicon"
+
+[tasks.check-labels]
+description = "Check every sentence in the test set files has a valid label"
+run = "uv run cafe labels check"
+
 [tasks.lint]
 description = "Find code problems with ruff"
 run = "uv run ruff check ."
