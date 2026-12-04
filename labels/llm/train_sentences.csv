@@ -1,0 +1,526 @@
+review_id,sent_idx,sentence,label
+wVvC6xtHHic32n62Imf65A,1,The only positive thing I could say about this place is the decor and ambiance.,aesthetic: decor
+P7NY_ptBNzb4QDMXudYAQQ,2,Fresh and great customer service,none
+_NwnPDotfSKIjEDSQnK2ow,1,"The setting is cute, with nice seating upstairs, lit with small candles.",aesthetic: aesthetic; light: candles
+kjkJaam9OQ8qqFJ5D478vg,3,"Crispy Golden potato fresh chips smothered in Colby, Gouda cheese, beacon, scallions and grilled chicken served with a side of maple  sour cream.",none
+UQCk5HqGzA8Lj6d5SKa6AQ,1,"Wasn't sure what to expect, but I loved it.",none
+BclzL6s8UY88lu9G7euLSA,3,"It must be your super shiny ipads, big windows, or simply the fact that people need a caffeine fix.",light: windows
+11S3JWWL5z5XiFEoIMLfdg,2,It's a great place to study or just people-watch.,purpose: study
+qY7pJiXqqk3es_EI70Dmlg,1,Very good Peets coffee.,none
+CLdK1gFFQ4vrdvQEIgAN_g,1,"It's got nice ambience, and I thought it was clean and orderly considering how many people were dining there.",noise_energy: busy
+3i3KWFh-jKVidL8cdYhtgQ,8,Cozy place to hang or work on a laptop.,"purpose: laptop, hang out; comfort: cozy"
+kXVF0emq_93UyluhSADLuw,5,"There are a bunch of of options for those looking for more standard crepes too, such as those filled with berries and bananas.",none
+QMRPFJeE_n2-H2-XkhaaQA,5,Why did this get 4 versus 5 stars?,none
+f7imtrvgWGVQ7uE6yKPhpQ,7,It has a nice atmosphere although at certain times it does get really crowded.,noise_energy: crowded
+jGyeergJGKyYoQ6uNnyeXQ,8,So never even looked at their offerings.,none
+6fa8imuOz_fSdSgaxbX2SQ,2,It's an affordable place to eat and they have free wifi.,purpose: wifi
+cv9bvQCa1FaY1zTRyeP2Dw,2,"The atmosphere is cute, cozy but still doesn't strike me as the kind of place that'll get absurdly jam-packed which is a good thing.",noise_energy: crowded; aesthetic: aesthetic; comfort: cozy
+NaQ4GlEg463JZPMFGUyNNA,4,"Although I usually forego oatmeal while eating out (because I can make it at home), the sweet berries, mashed bananas throughout, and perfect texture makes Square One's oatmeal feel like a worthy takeout option.",none
+L7_dGzZ06xOp6_YcHKEeHw,4,Good luck getting a place to sit if it's crowded.,noise_energy: crowded
+izi42NVa5ljB3mw7JBnfqw,4,"It's cozy and cute inside, and they serve Franklin Fountain ice cream, for the true Philadelphians.",aesthetic: aesthetic; comfort: cozy
+Ch5b9NuXUSCYeQWKE062jw,5,Another great neighborhoody thing about them (besides the free wifi and silent room out back for studying) is that they will sign for UPS or FedExs if you live nearby and can't conveniently be there to sign yourself.,"noise_energy: quiet; purpose: wifi, studying; character: locals"
+duKr6KwcXKNzL_qrZNqh0w,1,Decor cheesy and food tasted like a typical suburban restaurant...just average.,aesthetic: decor
+W9xl1uRpwKK-f82lqr14fA,3,"The second floor is more like a lounge area, with comfy chairs and couches and is definitely the most cozy part of the place.","comfort: comfy, couches, cozy"
+cwQhR1-UnHchdFYpbx0eaQ,2,We ordered our food and got a cozy little table right by the window.,light: windows; comfort: cozy
+DgyvAE1yPJ0nPfb_iuqnGw,2,"Their decor verges on spartan, but a wall length hanging adds a little warmth.","aesthetic: decor, minimalist"
+QqKFippfC0XCApGZZpiX9Q,0,Amalgam Comics & Coffeehouse may be my new favorite place in Philadelphia.,none
+v1ax1N7Ncn7yX8_TPo_TYA,1,I'm not really sure they deserve five after one takeout experience .,none
+Va47fWXJtYqFuvXZwBHGdQ,9,"Everyone brings a laptop, but there aren't enough power outlets - the charge you get from the coffee will outlast that of your battery.","purpose: laptop, outlets"
+BHZ7PIK3ZKPzU3Nyly4GMw,4,"But I've never had to wait an annoyingly long time for a beverage, and the quality is always great.",none
+jPbzu_XN3ZKRHeSaH066Cg,3,"Other than that, food was okay.",none
+DJBEVYQoViqgA_97JVBz6Q,5,"They say to use the hotel wifi (it's in the lobby of the Radisson Blu Warwick), which requires a password and which they do not have; 3.)",purpose: wifi
+0c2cWwGNfYtXSWb9E5AS8g,4,The restaurant itself is very quaint and homey.,aesthetic: vintage; comfort: homey
+_06D2D1GV8vSLIpzwicVBw,4,"I came a bit earlier in the morning on a weekend and grabbed a table no problem, but once you get closer to lunch, it gets quite busy (and loud!).","noise_energy: busy, loud"
+NdPL6QQgjN8oDyIe1WtqQQ,9,"if youre planning on studying/reading, sit next to someone without a lappy, and then put on ze headphones.","purpose: studying, laptop"
+gp_ECjS_V-QsRx-Exca2pg,35,"At no point during the visit, did the server apologize for the slow service or offer any resolution to our dissatisfaction.",none
+iz1vbQC7W7DxYoe-F1SHQA,6,You can also buy whole beans here to grind at home.,none
+yXQ2QVrfiGYDjK99DuqO-A,8,The best thing about Malelani Cafe is live music.,noise_energy: music
+c6UNT8wDGV4-JVA3x92GtQ,7,"Dimly lit, the environment was just so warm, romantic and inviting.",purpose: date night; light: dimly lit; comfort: inviting
+89BVFL1Od6P-yrS8imz_zA,1,There are different styles based on different regionally areas and different dietary restrictions.,none
+N8HYmMIDrxHD-qkA4pcO3A,4,"Still, it is a good place to get a fast coffee on the go.",pace: grab and go
+uSIHzLZpQKMArFSNKujpRw,10,"All in all, I would like to say that Rival Bros Coffee will get you RIGHT if you have a long day ahead of you, and like my friend said, it is the best coffee in the Southside of Philly!",none
+EWNtOVw_fUt2L_s0sL0qWA,1,I go to coffee shops to study and read.,none
+etcZ9gv66FE8daewEbccrg,3,I can attest from experience.,none
+QoLdcQ34xlxMCUoXXJVvXA,10,Topping it off were 2 perfect sunny side up eggs.,none
+Gwx7RIQxdwiWDjm59CbB1w,0,"Pains me to update this, since I really liked their chai.",none
+H33qDi1NbVN1WvTKe9Cygg,3,"The meat was not fresh (pre heated a couple of times), dry with no gravy.",none
+S2AG_BYLaxuJ9ltP5fnHwQ,1,Now I make the trek annually to bring my 90+ year old grandfather some nonpareils and Wilbur buds for the holidays.,none
+mfEs5IAYLR9iGbPSM94VRw,0,Great spot for a cool drink and shaved ice.,none
+zxhn9XOEd2Bv9stUJuqiQg,2,It was delicious and offered a wonderful afternoon caffeine kick!,none
+jHWwZ3zujwvcMn3MywE6Yg,6,The decor is also welcoming and warming!,aesthetic: decor; comfort: inviting
+sa8l7if56IfK2MxQJrT7wQ,6,I will come back for coffee to check the true aroma of Elixr coffee.,none
+jhdhmzljrauBiQNkuAGB1A,1,This place continues to disappoint!,none
+xE3yJZ4JxM7zj27adw3pPg,14,Pasta ... check ... except cold.,none
+Igv7LrdG6Z_MywIQsDHjcg,0,"The Brookie was amazing - chewy, moist, soft, and super yum.",none
+KlZcVAJeBNyhno4Kz3Seqg,9,"In addition to the excellent food I loved the atmosphere, and the music, the cafe-ish scene, let me feel like I could loosen up and feel more free.","noise_energy: music, lively; comfort: laid back"
+zhwzCsISSwksZyRwm-bp4w,2,"It's just pure white, and it seems very un-French and cold.",aesthetic: minimalist
+Obm8UJpn2Dh8IKYNAmaeRA,7,The powered sugar nuggets were also very disappointing.,none
+XGVXlW_jOcVR-JLQcYQi5Q,6,"(honey mustard, buffalo bleu, Donfire)
+
+As a chilihead I appreciate when things advertised as spicy are actually spicy.",none
+k1uC4YunG9NrLTxnjda1dw,3,Not too sweet and the texture was so spot-on.,none
+_RXhskjX5aIuG2qfynIKNQ,23,I am currently sitting in a different cafe a few blocks away with completely functioning wi-fi.,purpose: wi-fi
+MTXTPvvtOng4ptJe4_P14w,7,i kid you not!!,none
+zXxM-F7iR6cI1bqEd4Lw2A,4,"It was cozy while we were there with most of the bar stools taken up, but I can imagine it would be cramped on a busy night.",noise_energy: busy; comfort: cozy
+ZCzVw4SS0hN-Pi4STTd9hA,2,You can come here and study upstairs or just grab a cup of coffee before work.,purpose: study; pace: grab and go
+QE_ciKaMhYbawnC0QIilEQ,9,"This is not your standard waffle mix waffle, it's different, airy, light, filled with air pockets (which is a really good thing) slightly crispy on the outside but perfectly airy on the inside.",none
+jH886x3mTeQm6Egwy3TYkw,5,"cons:
+i really like unobtrusive, alternative rock Shins-style music in cafes, not kinda-loud 90s soft rock-style.","noise_energy: music, loud"
+XOgQ-_2IVTrcOZDc3LW8cA,7,Nine dollars and eighteen cents?,none
+F1kCaK19jnpnIBDFZvOkVQ,3,"The food was absolutely delicious, but the most notable part of our night was our server, Jessica.",none
+laHLEGv5Bd4fHseWS3sHxg,0,"Good coffee, plenty of comfy spots to sit, never crowded - what's not to like?",noise_energy: crowded; comfort: comfy
+0cNs7nTXUz4_JfOvfnq31Q,5,"I took advantage of their $1 donut special for opening day, and loved the Pumpkin Maple Pecan (just one per person, please - includes fancy donuts, but not the special Berries and Cream one that supports Mural Arts Month ... though they have a photo competition: Snap a photo of your Berries and Cream donut in front of a Mural Arts Mural, upload to instagram and tag #MuralArtsDonut for a chance to win a private donut making class with chef Matt Fein and other swag!).",none
+Kg-9svLOnwpwR86L-FDKLQ,4,"It was creamy, frothy, chocolate-y and had cinnamon and nutmeg dusted on top.",none
+2Y2K7nkc-2NQfBIFvDym6g,4,"Reasonable prices, but don't be in a rush to get in and out.",pace: in and out
+Ao6SRye2cobyVVkY40VhxA,2,"The pho is delicious, the bahn mi's are scrumptious, and you just can't beat the decor and the ambience.",aesthetic: decor
+GFntnppjrNMBRRq7TyA-QA,1,"The BF and I lounged in here after our scrumptious yet coma-inducing meal, however, and found it to be a really quaint comfy spot to just relax and digest for a while.",pace: linger; comfort: comfy
+Iy1dFXY_0UFZOob-TSCkOw,3,"Of course I had heard of HS on Market before, but wasn't sure if it would be too crowded for a bite at noon.",noise_energy: crowded
+1g3k1gJlZvoIt3tqtDthDQ,5,That being said there are tons of tv playing K-Pop music videos which I don't necessarily care for but it wasn't distracting at all.,noise_energy: music
+5ZiDl8t6Roqy5i_F0Z201g,0,Kind of a hidden gem but I was looking for a smoothie place and it was not too far from me.,character: hidden gem
+ZiqcfD7RUmz3mB1aGjAjqQ,2,Saw a ton of people hanging out and some on their laptops so looks like a good place to post up to do work as well.,"purpose: hang out, laptops"
+_hGxhFkuDV4ZBy7qOMqxow,1,"It had great reviews, so I was not surprised to find that it was super busy for a Sunday brunch.",noise_energy: busy
+p-8HfBeLLV1nsHLYIMsw6A,1,And I was too Lazy to drive center city from North Philadelphia for brunch after the holidays .,none
+Gibt8WcsfXqKyRf4gh8XRw,1,"I was blown away by the decor, food quality, extensive menu and service.",aesthetic: decor
+gymClencVCdORsOvvrxCeg,6,There's TVs everywhere playing music videos and the game.,noise_energy: music
+e7u5F1FVxASx0lZXKdr5Sg,0,"It is unfortunate that I like the food here, as it has driven me to come back despite being overpriced and almost invariably being treated to truly horrific service.",none
+9Lv3HYqHYGO_A2Ye2ydKWQ,1,"Owners Mike and Edna are great folks, work hard and put out really good quality coffee, baked goods, and a small yet solid selection of sandwiches  and lunch options.",none
+Cs5zqbme_XbFhAdEea5_fw,1,"Quiet, great coffee, great smoothies and well priced for the area.",noise_energy: quiet
+s-Q8Jv-BPBCU2wtUdF63Dg,4,"So, I let someone know that there wasn't any handsoap, thinking it would be resolved.",none
+H37ObQn9R0qf7DgNmxdkEg,13,"Somehow, we managed to consume the monstrous, mountainous sundae while other patrons filtered in and out - and then put all to shame by ordering a small cup of their infamous peanut butter ice cream!",none
+Ai6clDoq2L8Np4O0r1TlrQ,17,"I went with Very Spicy, which is 1 notch down from their spiciest.",none
+NOEg2UF6HKtaHhQKhOWayA,5,Love this place and can't wait to see how it continues to develops!,none
+enBIfqroXi7EUwdjrOeMjw,3,"Great place to hang out or study, and the people there are really nice!","purpose: hang out, study"
+w2AQtvAXiZBwOuGNOJtL6g,9,"Here's why: 
+
+I went there early on a Sunday morning while running errands, really hoping to be in and out fast.",pace: in and out
+f6KO6eQZZ4ccSTs7OQ7UXw,2,"I've been to both the Ardmore and Bryn Mawr locations, and I expected this location to still be somewhat cozy and comfortable.",comfort: cozy
+aHkJcE5smN3zd2rx1x371Q,5,Fun place to come with friends for dessert and to hang out!,purpose: hang out
+pxNsezvGyjQQA_K2wwG19A,1,"The food is only OK, and even when it's not busy everything is so slow and humorless.",none
+-2jgYxLu4wK1f0RMPVtjnA,6,"Travelers note: Passero's has a small footprint so there's not really a place to hang out, or chill, so grab your drink and keep on moving.",purpose: hang out; pace: grab and go
+M4JNZVZxMhwaFnf-SuzsnA,3,"The ambiance isn't so great, it gets pretty loud and crowded there at times.","noise_energy: loud, crowded"
+kfbLCl1MJ8oZOlGlzcJ2AQ,0,"Sabrina's is a cute, cozy little brunch place.",aesthetic: aesthetic; comfort: cozy
+bTSxO8zEtoz8QrJJXZL3Qw,3,Fast WiFi here too if you want to get some work done.,purpose: wifi
+N-LyScz1BA_wvMEHHnxxhg,4,They have a great iced rooibos latte and all of their food is to die for.,none
+rB7yIDc0hpJaOpjmZKJi4Q,7,I will go back!,none
+ZSxo_v9g0QWM2hRz3A8imQ,1,"Now I went in, normal busy day.",noise_energy: busy
+kFJCbh4NSO2xgsaV4jnA9w,4,"I'm leaving a star off because, although this place is adorable, it is small and very crowded.",noise_energy: crowded; aesthetic: aesthetic
+4KYNvDlnYSNkkONynjFAqA,7,"Overall, great place to stop by, but don't expect to be able to stay.",pace: grab and go
+2il9SFo9jyBbWQb3wEKKQA,3,"During the spring & fall months the few outdoors tables are perfect and the interior is great (very homey, dimly lit, and comfortable).",light: dimly lit; comfort: homey
+_ZT0G5I1-n2RVxIkyqhDEQ,1,"Makes authentic bahn mi's( no they are not called Vietnamese hoagies), taste good and priced reasonably!",none
+75YNRSuoXnGcWZyRhLpmYg,17,"Fourth and finally, the place was kind of dingy looking, especially after the sun went down and the natural light was lost.",aesthetic: aesthetic; light: natural light
+L-fk4kaWiP8voMN93h2tNw,13,"The atmosphere is busy and fun, but it's not overwhelming or too noisy.","noise_energy: busy, lively, noisy"
+ut5wvDRc-Lf6bQGHPxGX9A,18,That's a wee bit much.,none
+LvVvUZ2j-MZqncEkVw8TrQ,15,Not too crowded and they take opentable reservations which was nice.,noise_energy: crowded
+cfLCfLXSlY3N3i7ivJ3DUw,2,"Bluestone Lane is extremely popular in NYC and has perfected the super trendy, ""did you really eat it if you didn't Instagram it"" avocado toast.","character: trendy, instagram"
+5WnJKf_s92CQ-w73GjxL_Q,4,Such a great place and it really gives you that classic vintage feel when you are inside.,aesthetic: vintage
+tOnG1qlr60BbWHY6lDGwow,7,A good simple dish.,none
+NG3jKn2vM_fWOZRj1w9QqQ,2,"I thought, ""it's ok it was just a mistake"" and moved on.",none
+pWIxmvesMSt-b_It_OU8zQ,7,"The crowd, noise, and loud music is enough for me to make a run to Mr.","noise_energy: crowded, noisy, loud, music"
+mwhSb0Qi4posWmzf-ZBSCg,2,"The owner worked with us on a group rate that made sense and allowed us to bring in pizza, beer, and a music teacher for the kids.",purpose: hang out
+doh-4j-aAYBjQtiTLpU2Ug,9,"But by all means, I was very satisfied.",none
+9xjRbuX5tTKz-V2xTmY6bQ,1,Other then that the wait would of been 20-30 minutes because it was so busy on a Saturday brunch hour.,noise_energy: busy
+OORhqk6oIGVtVPKytIaRQw,6,"They were open to our modest budget, listened to our unfocused inspiration, and somehow collected it into something beautiful and totally nailed our aesthetic.",none
+CI65hBe1ZGfTIXWau6XU9A,3,"I don't really like talking to people, but the morning staff is so good at remembering orders (You want an Americano with a churclate durnut?",none
+SOVoln6DZAS9uipr7ZJkJw,2,Both the croissant and hamantaschen were a little dry and not very flavorful.,none
+Wdt3hbfoY7t-Thive1c_Rw,1,This place pretty much has everything I'm looking for.,none
+9yg9V_luW7WAZujz-xdGRw,4,My husband and I have vastly different palates/preferences than each other and it was nice there were dishes of interest to us.,none
+vsaKk3buaIUeaxZK04S0lA,23,"), I may try those instead of Cosi.",none
+F9hyzMTTncOFUEl80Ors1Q,9,"Just when things couldn't get any better, it was time for fried chicken.",none
+vcIn2U0N_2MM6vNzMsLe1g,1,The employees are VERY slow and are constantly being loud and shouting things.,noise_energy: loud
+uhsTIXldjDT_rIDq0FmVnw,2,Really sucks bc I wanted to like them.,none
+VzobE7cBtaOnovQmMrZ7jQ,29,"Service:
+The staff seems friendly but a bit offstandish.",none
+IQWhI0__XRAUR4ombdt_ng,3,My friends and I just stayed there for about an hour bc it was so nice & quiet.,noise_energy: quiet; pace: linger
+EYfpRw2OJ84tZ-gM4rbTKQ,0,This cozy little espresso bar is tucked in a little strip at  the Maplewood Mall is my go-to coffee stop when I'm in the area!,comfort: cozy
+QTVDZTlYMsK0LccsaqVoTQ,16,Everyone wants to go back.,none
+G_YDKkIIrhyT9Zq7_THWsA,4,We did feel very rushed through our meal though.,pace: linger
+8iDYu8tlPh7dHcfXdGrxkA,0,Ordered takeout here via Grub Hub.,none
+A61mlChpHPX-vpgjIfOQbg,8,You won't be disappointed.,none
+kjQmkpqJKCW5UnzcxSoApw,3,Or at least how I imagine them.,none
+yIjd11KMqVGY67dgmvb95Q,8,"and alas, my picture of perfection was complete: huddled on a comfy couch, warm porcelain mug in hand, positively content on a sunday afternoon.","comfort: comfy, couch"
+2OeUl9AdPSvlgbkR2dEx8Q,4,They had all your classic brunch options and even Huevos Rancherso but I decided to opt for the Shakshuka since it was a cold day and I was craving something cozy.,none
+dMoC_i8DUB93HbCok5VjaA,7,"The last time I went I had the Coq au Vin with his Food Network famous mashed potoatoes which were delicious, creamy, and perfect.",none
+0MkbuWUJmsb7R6lEK7sx_w,10,"The ""parker house roll"" was similar to a brioche bun, and there was more spicy mustard than Russian dressing.",none
+d3hQF3S-UWzg4eGKY-MFAA,5,"I'm glad I finally had a chance to try Cafe La Maude, but I won't be back due to the experience not being a memorable one.",none
+CsUu4qxdbWANCAyJ8tQMJw,0,Busy place as it is in rittenhouse square.,noise_energy: busy
+anshbFObxRUM4GtIkStk_A,10,Cuevos Mexicana met my wife's approval and believe me that's not easy.,none
+EVg_DgweQmo1GehrIOPXnw,2,"Make sure you get there at the start of happy hour because it can get quite crowded and with the deals during that time, people can stay for awhile.",noise_energy: crowded; pace: linger
+u_0cMEeEstXXx2TBsmV6ng,3,I was frustrated and didn't want to wait for them to make me a new one so I took it.,none
+Pz6EK60T184RL_NaRn2FWg,20,"This is such a great spot to come solo, with friends, on a date, or a large group.","purpose: date night, hang out"
+gEkpuRM6nndUkQRxM4y3GQ,6,Charming decor + owners is also an added bonus.,aesthetic: decor
+daAPTS5WkZKgHvORqZxo7g,0,"This place is so rockin', I don't think it needs another review lauding it's goodies, so I'll kept it short:
+
+Delicious baked vegan goods and a quirky staff located inside a kitchen from 1952.",aesthetic: vintage
+g3w8RN8Ctfs_hqKcjGFz_w,3,"The staff are friendly and very attentive and the cafe environment is very inviting with a clean, crisp minimalist format.",aesthetic: minimalist; comfort: inviting
+13M1UV38RGIwonxIFLPD6g,2,The free wifi was a little spotty at times but barely pales against campus wifi so I wouldn't complain too much.,purpose: wifi
+kYcl6fc2DioRqI9fjPDwag,1,Delicious items and great customer appreciation.,none
+HNDM5iGcUS3IjsXEdS-6gA,7,The server was very understanding and we salute her for giving us a few moments of peace and quiet to finish eating such excellent food that not only looked delicious but tasted even better!,"noise_energy: peaceful, quiet"
+Qhj0ZAVcT5O5WyV4uq3r6Q,13,I'm used to traveling to other cities for venues that play electronic music so it's great to know that when I'm back home I have a place to go.,noise_energy: music
+CD2Dsxs7Yc-F9Zw42HqKuA,5,They had a ton of people working there but they were so consumed in their loud conversation not a single person came over to see if I needed help.,noise_energy: loud
+w-dIketoBRwOG7Mqxwau_Q,4,"Other people have reviewed my exact thoughts: Oppressive & Obnoxious, I'd also add Rude, Awkward, Pretentious, and Silly ... Why?",character: hipster
+vDlwz_R0fpZ_CtuOfhyACQ,8,"They're delicious, anytime of year.",none
+rAdrlypT4jguo4PRZipMPA,2,"It is a bit of a pain that you have to go pick your food up from the counter, but it's well worth it!",comfort: laid back
+jD178GH5n3RvLoDuO0uKZw,25,My main course was the coffee-rubbed hanger steak.,none
+pYcR959GvAIYV7D6O5mnvA,11,"It can be quite loud in here, with only a few there are only a few hightops; I wouldn't come here to study.",noise_energy: loud; purpose: study
+qRJhWXQ85vzL8oB_HKGkZQ,13,"Cons: wait time, can also get rather crowded on the weekends, but the staff is all very nice and the service is rather speedy as well.",noise_energy: crowded
+kR5yEgSf9DYz2DSrcmZ-VA,15,The people here are absolutely lovely.,none
+mUDnvWP2oWGdcVPJ1I9PbQ,0,This hidden gem in No.,character: hidden gem
+JZ_iJmePW7LC-e-QPGPecQ,3,"There's always a fun mural on the wall to give the place some personality and a pop of color, the music is good, and the decor is welcoming.","noise_energy: music; aesthetic: murals, decor"
+I3SJVxULfqX2KcFHHUkf_g,1,This review is based on my experience there today.,none
+nvGyc4SSU_UpijvNR9MQeg,6,LONG LONG lines sometimes (especially in the summer) and it's a very small space.,noise_energy: crowded; character: trendy
+hyL38T3STL2KKdAEoR_Z8g,5,Studying at this cafe made studying for finals much less painful and highly recommend this cute cafe!,aesthetic: aesthetic; purpose: studying
+yC0PRxIBCkCD8EcDLi92Yw,1,"It has an awesome, SUPER hipster vibe and I could see myself hanging out here/doing work.",purpose: hang out; character: hipster
+lehyYUj9pnSS9DrI56ewuw,0,Tea do has been slacking lately due to either the staff don't know how to organize orders or whatever it is.,none
+9rsW7Rgb3cy6gv0OPGKiFA,15,It was very irritating trying to do work with such a slow WiFi.,purpose: wifi
+RTOXo5p9vy4ePQq6d2w-Yg,3,Definitely will be ordering takeout from here!,none
+xpCGUPbvL82UqMyADlY9Zw,2,I've had several of their gelato flavors and I honestly love all of them.,none
+m8fuvLidaa6w69WRWXK7fw,9,I like that it's a quick walk from Rittenhouse Square.,none
+j00eCCvb_6EQzrHnRKRmxA,0,"Good damn food the best in Philadelphia and I've tried them all west south west north Mt Airy, G-town, west oak lane and Ron's top them all that cabbage is the best it's worth the traveling let's not forget norristown come down Olney you'll get what you paid for and the extra $ you spent other places use for gas to come to Ron's",none
+3XpfTg6ppnpajwWUi2j_OA,4,It's Korean styled so it's similar to your BonChon and KyoChon.,none
+LvwRWKw1Z7s1JRBXnoKcyQ,3,They've fine tuned their contactless ordering though so it is very easy to order online and pick up in-person.,pace: takeout
+Vh0MgTzuQ-z7DEYJOOYWRA,4,great vegan and vegetarian options.,none
+VTW1iL3qcyR-d39JM7BggA,1,"The food and service are incredible, the decor and ambiance are charming and they even go the extra mile with a complementary app and biscotti.",aesthetic: decor
+g4cwk52qzLu3pffPwORwsw,8,The room is spacious and relatively well lit.,light: natural light
+sBWmUfzr47spSa3Z983FdA,0,"I think this is a little pricey, but it was a cool experience.",none
+eVZNMgVHUYbykxGu74owdg,10,"All in all, just not worth it.",none
+MaSpVwFmsv05N3LaN_RAXg,6,"I get it if it was crowded and there was a wait for a table, I would have no problem with a waiter asking us to please give up the table since we were done, but there were no people waiting, and 3 empty tables in the cafe.",pace: linger
+NbMcusnMd1BH2c9DNDxyCQ,11,What I did not like: the price.,none
+6sM2EkDZ-AvzafowAlspDA,6,I knew I was kidding myself.,none
+ChszR_Ys1wLRRUYewR57NA,4,"From an aesthetic standpoint, the store is open, clean & airy - and didn't feel tight and claustrophobic despite the good # of customers that they had on their official opening day.",noise_energy: busy; aesthetic: aesthetic; light: airy
+ZTK55zi5WlHHTSPbUWCaAA,18,"Or the ice cream will melt and make your waffle soggy and cold... 
+
+As for decor and service, their inner decor has definitely improved since their soft opening.",aesthetic: decor
+cgmhaEpCLc1n1BkHV6V0pA,7,"All in all, it's a cute place for a quick visit and to catch up with a friend, but I don't think it's a good place to sit down and study and be productive.","aesthetic: aesthetic; purpose: study, hang out; pace: in and out"
+QPMJMsJc6Wc4uLpAtLNBZQ,1,long long long wait for food on a moderately busy wed ( last night!),none
+ZWkbHsJKQImjoheosbngag,5,"It has a European feel, the kind of cafe you see in an upscale market over there.",aesthetic: aesthetic; character: upscale
+NbMcusnMd1BH2c9DNDxyCQ,13,"Sure they use quality ingredients and it is locally made, and it's trendy and a nice spot- but really?",character: trendy
+jEaUeznG5BC1W4NiAOwH1g,0,Cute little place on the east side of Philly.,aesthetic: aesthetic
+FCXbYtCsbEq8fzBlQshmYw,1,Weekend nights can be really packed with few to no options for seating and pretty loud noise levels.,"noise_energy: crowded, loud"
+kA1PkH5Vo3W0Tv7gfIYNYg,1,They serve la Colombe coffee with amazing food and have very friendly staff.,none
+0bYBvb7MZ5dZYwEPtR82YA,2,"But, It is a very popular place and the food is delicious.",character: trendy
+B51kgB8GdoRVnfCwzzFCkQ,13,"Dieser Burger ist einer der besten Burger, die ich je gegessen habe!",none
+xytNzXinMkm00CDGYOMJjg,9,"Last time I went there, the music was really annoying and was being played too loudly, so I decided not to sit down and read my book like I had originally planned.","noise_energy: music, loud; purpose: study"
+PkDQQs5y0m5PjUU393G5vQ,8,I also noticed that there was a lot of take-out traffic with lots of people enthusiastically picking up their orders.,pace: take-out
+l6QDFnT8Uq7B7sBgiQp6-Q,7,People tend to be louder and it gets more crowded.,"noise_energy: loud, crowded"
+PjP8TAqSCZpeXorP_1fEaQ,4,Across 1/2 there is a smooth wooden bar with four cherry red metal (comfy though!),aesthetic: decor; comfort: comfy
+KXP_qIVi0uxnQe8J9P08Zw,19,"Competition for the brunch/lunch scene is fierce on Walnut Street, and if anyone knows anything about the word fiErcE, it's me.",none
+qeoi2c9EIpj64VjRaE7AEg,4,"$20+ for a Cappucino and toast, say what?",none
+gJXejHoBddr1VnOP1Rxetw,4,The veggie  eggs sandwich is delicious!,none
+kTI71NKXesNXk3DXr65VGg,13,"The menu is not extensive or unique but has pizzas, calzone and Italian dishes as well as cheesesteaks and sides.",none
+KQ0wvj02Flz5p6M1U5OCcw,2,We arrived without reservations at 4:30 on a Saturday and were promptly seated at an upstairs table by our friendly hostess.,none
+KkSearnRwfcGhrbx4AKOwQ,5,"I haven't noticed it super crowded/busy during lunchtime, but I guess I normally go at 1PM instead of noon.","noise_energy: crowded, busy"
+i_LxwcFR-HVf0TPVHRqzNw,11,"Everything is reasonably priced I'd say, and if you are craving dim sum during this time, I would highly recommend you give them a call and try to get something for takeout / delivery.",none
+7oljZZeGwTX02NnMFjvMeQ,0,I truly don't understand the hype about this place.,character: trendy
+XpccOc3Yd-3NqRKlr1B3qA,4,Tiny little place right off of Broad Street but dang!,none
+IPYBe-y2TPuUfxeqLAgT3w,5,"Second, I thought it was more fast-food-esque, and it was definitely a sit down, take your order and relax atmosphere.",pace: linger
+FkuTetDBRq0c_mLzqYX6Vw,0,I stumbled across this coffee shop as I was looking for another  I'm so glad I found this!,none
+kU0EPly5EooXnar2C1-tLQ,9,"Probably best to bring work that isn't heavily reliant on the internet, although it's certainly workable.",purpose: wifi
+OX8xTcei1nFQz4i7D9fljQ,6,There was a side salad with a unique dressing that was scrumptious.,none
+Ytmn2bZ3wW9dgfuMZOY76g,0,"This may sound like an odd reason to like a place, but they are the only teahouse that I know of in Chinatown that has a readily accessible power outlet.",purpose: outlets
+TXInwttPS2T_Blmi5I6yow,8,"Has a working fireplace, good and reasonable food and coffees.",comfort: fireplace
+6LnRzHOojO2eHiaW27R4fA,3,Take a moment to enjoy the outdoor seating or jump on the free wifi to get some work done.,purpose: wifi
+58OfZpgwI70E1QsQGUxlGw,0,I came here for a quick breakfast meeting and it was a great spot.,purpose: meeting
+HRRmia710p8Wut9v-oIZlQ,3,"Everything we got, from the roasted port dishes to the veggie sandwiches were perfect.",none
+JJREp6RNTQd1sdjf3JJK6w,4,Need something more upscale or elegant?,character: upscale
+ere8bWOj36kw2Y7wOVsSgQ,3,The building is brand new and the decor/lighting is way better than the old location.,aesthetic: decor
+Dp1WT1gJguuJi4AtiJC3cw,2,"Pretty loud, but great for catching up and rowdy groups.","noise_energy: loud, lively; purpose: hang out"
+PoCGuXZl-3OxmnhkSW9q-Q,2,Also very loud so maybe Tuesday is just a different vibe.,noise_energy: loud
+i9B6FUUGl3g0sDYKcUHg4A,0,Situated in the middle of an otherwise-un-noteworthy strip of sansom street is a cozy haven for designers and tea aficionados alike.,character: hidden gem; comfort: cozy
+i08zbSXOTIZv7cu7jG8AnQ,4,The seats outside are petite bistro sets which seemed cozy and European.,aesthetic: aesthetic; comfort: cozy
+jJb7RIg-cGUbJkLRfkeGoQ,0,"Parc is a big, busy place.",noise_energy: busy
+yvfDIF3C7UPcJ4oujOza2Q,4,I have nothing more to say.,none
+_tu5BH35GrYvX1Y98SjKpw,5,"The coffee still sucks, and sometimes the music is pretty crazy, (Death metal at a cafe?","noise_energy: music, loud"
+-7S1SQ0o2p9aNG2ztLF_fg,0,the hipster vibe is on 10...and the Macadamia latte is off the charts!,character: hipster
+Xp-GirGODCXaQt6yMnC-Nw,1,Husband and I were looking for a reasonable priced restaurant near our hotel and found Race Street Cafe.,none
+bPqRn3MmLyj10y-vLaUJJA,3,"Many of the barristas get more and more rude with almost every visit which alone I might be able to accept if it were not for the fact that it takes (literally, zero hyperbole) 10 minutes to receive any espresso drink.",none
+q7iQyxRCTeMLN7DQGWDIPQ,0,Pleasantly surprised with this off-Macys mid-city Starbucks.,none
+RvgPmq8FnbiDeqyL5yUJiQ,10,It has an industrial vibe with communal tables and a ton of open space.,aesthetic: industrial
+gtC1TzArvlLdrB3vlGwxnQ,3,"I enjoyed a delicious Pronto Chicken sandwich here, I always enjoy the loose cookies, they have a nice refrigerated selection of beverages and I have seen this location offer a few items from Pure Fare, which is great, I have become a real fan of Pure Fare.",none
+pFXSLlKwz898pjgb1XPoKg,3,Gets busy so call ahead...,noise_energy: busy
+AFwdPth1hAJqJvcRDquztQ,4,It was quiet and good place to get work done.,noise_energy: quiet; purpose: study
+_FdSQ_yNfIVVRtDZHqLSyw,5,would highly recommend this sunny brunch spot in an unlikely block.,light: sunny
+EzdHq_2IUq-p_c-q3PBXpA,3,"I really like the Vietnamese hoagies, which, apparently, are not made on location but are delivered daily by some distributor.",none
+2HnXsOJHAHqg5Agq8OT7kQ,4,"I'm an ice cream fanatic, but I didn't find the ice cream itself to be anything special.",none
+AGmHDI6JstyvL5aeQ6ov-A,2,The service wasn't slow this time as it wasn't very busy - but there are times where it can be suuuuuuper slow.,none
+2brA8dRBQZrd0LQsttT9NA,31,Why are y'all not communicating?,none
+pHIlI5s3K69K6eHG6vrXsA,9,"Décor/Ambience: 4/5
+ - Parc has a very French feel in that everything about the place is romantic and worldly.",aesthetic: decor; purpose: date night
+s_o8FmYB-OP17Myx26BLFw,3,"great for studying or getting work done, since there are outlets and wifi.","purpose: studying, outlets, wifi"
+jMVWY9djqjp9al6yt4viFQ,2,There was a very loud action movie playing on the TVs and made conversation difficult.,noise_energy: loud
+Nsa5m4_IGjwn6x1-R2UFLg,0,My absolute FAVORITE breakfast spot in Philly!,none
+KzX54hG4rQxNyasbTLGNlw,8,The restaurant is small and they take reservations.,none
+uEIpN9vtBPwX4ywts96nIg,8,I wish they had condensed milk but they just gave me regular milk.,none
+pNDDZ5vIIgzD7wfZA7j2nA,2,"They have a few tables and chairs set up outside, but inside is very cozy.",comfort: cozy
+MnIZDR5pxOq0lPUpAlt7gw,1,This quaint little neighborhood cafe is just the bees knees.,aesthetic: vintage; character: locals
+mBGvuNkyOcM1ANiPXiAhcA,4,It can get a bit noisy though.,noise_energy: noisy
+SVOAvJae14JuFi8hY8SAtA,7,My only regret is that I didn't get to try more things.,none
+7jHvxMsEG0LM28S0KICwKg,0,The coffee here is my favorite in center city and the study environment (pre-covid) was amazing!,purpose: study
+14jt7jvo6chXPMqk0CI5AQ,3,"That being said the apps, drinks and service were great.",none
+xSnq1fHmHEbsXLyUH8j7NQ,7,This is what happened for well over an hour while I was trying (without success) to concentrate and get some work done.,purpose: study
+9Od5VCAWkBIEUmZZTH8mSQ,1,I'm always a fan if they have almond milk.,none
+6cy3s-UYKzmQLCkRwVySgA,3,Thanks Falls Flowers !,none
+ToG_4TBcuoA73ptW0WOboA,6,"Once, when we were a larger group of 5 people, we did call ahead to reserve a table upstairs and brought in some wine to have with our huge shared platter of food.",purpose: hang out
+kjQmkpqJKCW5UnzcxSoApw,0,This is a hidden gem (for now) in Northern Liberties.,character: hidden gem
+uVrH5s8Da-e_rNqHY_wOng,1,I'd be more forgiving (but not accepting-i was a server for many years myself and this is not the way you treat someone whose tips pay your rent) of this treatment if it'd been either a busy night or we had seated ourselves.,none
+VJEtJzH0GP_gFYjKDVIstw,8,It's cozy but never seems crowded.,noise_energy: crowded; comfort: cozy
+JDi3JHzB9SJfD9vB8laUOg,0,First I'd like to point out that High Street on Market is located at 101 S. 9th St.,none
+WhVfTQtj3in70MVZbrRkWQ,26,"Thank you for the level of quality and service that you provided for my tired, hungry family (the loud baby included).",none
+6Z45Z47d-cfzHqApcVNDOA,5,This is a much better choice than Starbucks if you want to hang out and get some work done or meet someone for business.,"purpose: hang out, meeting"
+BfzpUDJAF98obdVZjSHIbg,5,Well worth the money and a real deal compared to other ice cream shops,none
+i9XLqs3zQfylTxOUDdFJPw,6,"There is also bar seating that faces the windows so you can people watch, which is one of my favorite hobbies.",purpose: hang out; light: windows
+9aZBkv6kExLQAvOSceXsvQ,6,Duck confit was a little shriveled up piece with very little meat on it - would have expected a larger leg or another smaller piece to go with the one I got.,none
+q68z1NT0BmkQcawW6fATLA,8,You'll also find nachos made from plants that will make you think twice about everything you've ever had covered in queso.,none
+annWuO9x5JdVqKhXxxkxOA,1,"Not only do they have delicious smoothies and wraps, but the atmosphere is cozy and comforting.",comfort: cozy
+X1blhwbzDTT7G10Prtw-yA,3,Get there early as they are always busy and they don't take reservations.,noise_energy: busy
+bGivVFjTN3EFPhtDq6Xj8g,0,Great atmosphere great service especially on a busy day (Friends and I went on St Patrick's day) this is an especially great brunch spot but just as good for lunch and dinner too!,noise_energy: busy
+gxshjctXYbo1OIH3Nm8pLQ,12,"An establishment like this that bullies its customers into ordering things they don't want and need, overcharging them, making them pay more gratuity than they deserve and not showing any gratitude or humility towards their patrons is not worthy of loyal customers nor successful business.",none
+nHgzQB0xsdEBGZJaJFMCPg,12,I decided on getting one of the specials...gingerbread pancakes (tis the season!),none
+nmM4W9X9QBWgW7ttBsaCPw,0,I had a very positive experience at OCF yesterday.,none
+HFasEEJyMe3qk2dp7Jg9Ww,12,"Music is pandora and there's free wifi, complimentary newspapers, and the best selection of magazines I've ever seen in Philly, New York, or DC.",noise_energy: music; purpose: wifi
+UfvPdn3lWtv78BDDrBFX5g,2,"As the years passed, the quality of the cakes have subsided.",none
+HRYAMwEpVLPFpHRHme5i4g,0,"Friendly staff, good tasting Caramel Latte, cute modern minimalist decor and lotsa hot guys hanging around prolly students, AC was really cold which is good as i stopped by when it was 90degree outside, outdoor seating is comfy and I can see why it gets really busy as its a great place to hang out, need to try their cold drinks still","aesthetic: minimalist, decor"
+hZpRyS9EyvgHExF222SX3A,13,Fries were very good.,none
+Yaz9ahUAXwGadqO-77lqQw,2,Tofu scramble was eaten up to the last bite and kept my tummy happy for the 7 hour drive back to Boston.,none
+sfX7BB3mjVSSBKogMoP18A,2,"As is the cherry one, with the mushy cherry in the middle.",none
+ys17E1EyKrHZhpeDmO1gQQ,1,They could have been touched by anyone or anything.,none
+HDsmUL_bSbK3Pzza9QzKQA,1,"Non friendly staff and cold feeling inside, I've only ever sat outside on the lovely quiet block in fishtown.",noise_energy: quiet; comfort: inviting
+1-ENfxJycAh9GN803aNk6w,3,Dark candlelit atmosphere was nice but a bit *too* dim for our taste.,"light: candlelit, dim lighting"
+4muptZODJDxJ1PSJgBtYGA,6,After studying the menu for a few minutes my companion was instantly won over by the cheese list.,none
+v4OETvP7mjfGrGVOaUNufA,1,"With any purchase, they'll print you off a wi-fi code good for 3 hours.",purpose: wi-fi; pace: linger
+X9WQU4m0zbnY-iSZgxzvPg,2,The ambiance is super laid-back and welcoming and great for meeting up with a friend or getting work done.,"purpose: meeting; comfort: laid-back, inviting"
+7_QjtFJ4OpOLYx4kvOODhw,4,So quaint and cozy with delicious food get the Anana salad not sure I spelled that right but it was amazing the french toast is great too!,aesthetic: vintage; comfort: cozy
+AlPZAGU0lpBiyJ_NDGm3DA,6,Got their chicken and daily flavor of the donut.,none
+X-Q5a8vjigXZS45u6jTS4Q,0,"Delicious sandwiches, a fine balance of flavors,  friendly staff and good bluesy music!",noise_energy: music
+sdVQJLJPJxJruAuFXcDNnQ,3,I got a free hand pumped doughnut!,none
+OORhqk6oIGVtVPKytIaRQw,2,They nailed it - I received compliments on my bouquet and our venue decor all night.,none
+Q4HbbYOTbZt7B7x4PCR4kA,1,The latte and croissant were definitely made to perfection.,none
+9Aiw0jlb93tIX8X5ABMKIg,1,I was so happy to stumble upon it while walking in south Philly and I'm so glad I did!,none
+LW9KcBXtOPUEjVb-aQwpIg,1,There's free wifi and it's a good study environment.,"purpose: wifi, study"
+nCMJEBqLbYqHW_GL5F7KVA,3,The atmosphere was friendly and the music was not distracting.,noise_energy: music; comfort: inviting
+EX2oyCOz1GOk5Y-UMlB3Lg,1,She is quite the picky eater but loves crepes so she was very happy when we came upon this cozy little spot.,comfort: cozy
+nORMteK06wsidPE3iBZl1w,0,This is a hidden gem in the Germantown area.,character: hidden gem
+qkRxQCHd3lH1HckWQ58skQ,2,"After buying my latte and setting my stuff down, I returned to the counter to ask for the wifi password.",purpose: wifi
+t21XodlXfViGeu5GxGUsfQ,5,"It's a really warm atmosphere and the music isn't too loud, so I'd recommend this place as a study spot too.","noise_energy: music, loud; purpose: study; comfort: inviting"
+dyiTiUXqE1M0RFCj5gGQlw,0,This thing is definitely not a flat white and why is it so frothy but the espresso itself is really good and the location has nice decor.,aesthetic: decor
+f_sBsNfO6WDbsZRxTrqKTQ,6,"We enjoyed the ambiance, the music, the low din of conversation, the decor, the kind staff.","noise_energy: music, quiet; aesthetic: decor"
+H-c6MEomwAQ5e80yv-ruWg,1,I enjoyed my iced red eye - iced coffee with a shot of espresso - and a comfy table outside.,comfort: comfy
+TccFEULXU2JgYYKG4DytiA,3,"And in the end, you bus your own table.",comfort: laid back
+gA-_dq372ir8vdzwRTiwVg,6,Now we have no ice cream and we have to deal with the side effects of her having consumed dairy.,none
+mTaWBUqQuFeT8-Qp44woMg,2,Also not a lot of seating - lots of people camping out here to study,noise_energy: crowded; purpose: study; pace: linger
+tOlVfvhh_3RwXEdwvab0QA,5,The atmosphere is very laid back and friendly staff.,comfort: laid back
+u_Ed4KD0O67op21jjbnZWQ,1,They do not have prices listed on any of the prepackaged grab-and-go items for sale (which basically includes everything except made-to-order drinks).,none
+DI0HnVczBXDnvXKqtLxS4A,7,"The staff behind the counter were quite hipster/bohemian, witty & quick!",character: hipster
+X2B-L59Nq82wFbaqGLw8LQ,2,"On the weekends, it can be tough to find a spot since a lot of people are studying here and come early and stay all day.",noise_energy: crowded; purpose: studying; pace: linger
+1AEE_FvsU1QJehj53pkJ2A,0,"I found this place on yelp, according to the high reviews.",none
+DugpeKsiVdsUG8ut7gzCzw,2,"Free WiFi enables patrons to get work done, all while feasting on delicious, healthy, and filling food.",purpose: wifi
+t1lEuT32Z4YyREIsoGWvbA,2,Super cool cats working behind the bar.,none
+1nXrGga48vnQAoahPp1dNA,2,"I would have liked if they had maybe ONE more table, but that was really my only nitpick.",none
+x0uBuUb5eCfIVmP-bGTmfQ,6,"If this were in my neighborhood, I would stop in regularly too.",none
+lfqNz8k3ihfNcmnpXUVW-w,0,"So finally Philly has a tapioca place that's trendy like the places in the West Coast (Tapioca Express, Half and Half, etc...).",character: trendy
+dsoP5La2OrkoLkOOeEsHqQ,4,"Miles Table is not the largest establishment, so if you are coming with a group of more than 4, it could be difficult to find a space.",purpose: hang out
+oFt3Qa5zJLYpqyRrXhflZA,3,They even gave us a few extra donuts while we waited.,none
+coi5tKP2XIpMvPtbJUE9jQ,2,I went here for dinner with 13 people and even though the space is small they made it work and everyone really loved it.,purpose: hang out
+EHzfnkemwxEZLMXmrGyQ0g,4,"I think she is very nice, she is just very busy and takes a minute to warm up to (and working retail is wicked hard!!)",none
+JqprrKVUuejpmLYx-IwStg,7,Sushi and rolls very good.,none
+Di4gWH1ZDZ1GyIXhB0REsA,2,"The decor is modern, calm, serene and yet homey.",aesthetic: decor; comfort: homey
+5QXFmGP22COKQzB87Ws1yQ,7,"I was actually happy about the no wifi thing, thinking ""great, nobody will just hang around""...Think again!",purpose: wifi; pace: linger
+w4EAbpmmp8cxof44ehIr7w,1,The coffee is delicious and the parade of dogs that come in and out of the store beats people watching any day.,purpose: hang out
+Cykfh5j6LA9U1Xwy1aXzjA,5,"There is a restaurant and bar behind the gelato counter that I didn't go into, but the atmosphere looked very inviting.",comfort: inviting
+ePrbrfHTPPFQWcR8qppXfA,7,They were busy but what we ordered wasn't difficult they just seemed disorganized.,none
+XJb1EaUalCL_zoc9SKy1fw,13,I recommend not getting their Seafood noodles(?)..,none
+1PTBVoiDJhNmfCZ0OK-Ojw,4,Instead of blasting hipster tunes he sticks to a classy plate of Parisian melodies.,noise_energy: music
+ec2O7rLr8NILDIW4pquXlg,3,I get a version of that every time I go in--they're either annoyed or busy chatting up their friends.,none
+l1Jlz3w1rtcgH7BfOOUruA,13,"I wasn't ordering and sorry, does answering a question while stacking cups require too much multitasking power?",none
+nsH05k3wlFajEdsi0WFX0w,4,Lots of windows and light green paint bring a lot of light to the petite space.,"aesthetic: decor; light: windows, natural light"
+QWyAonRbfDFmfV7ASkXuAg,3,"If you can't decide what to get, I implore you to try the Portuguese egg tart.",none
+6f9IgHTdc5tH7wkp_EOHlQ,0,The service was good and the waitstaff attentive and laid-back.,none
+Ia29brPg2sl69TEN_q1IHg,0,I was there today 6/22/21.,none
+M9Zc1FkcS3IJTRJlR0eTiw,1,"I used to go every week before the COVID lockdowns, and I recently found out I can do takeout!!!!",none
+x-i9a7gFim19AYrYHFSoXw,0,"I compare gelato places with my base point being Pitango Gelato, which I think is my favorite of all chains.",none
+QdHCbnZ60SfBuVqsDSwvXw,0,The first dessert places I went to when I moved to Philadelphia.,none
+RlECAWamjLyq61M2QdqRWg,15,We were both really pleased.,none
+d1uLFXRhIo56uTz6T4iYjA,3,"The inside houses a fine cafe setting with a wooden decor, plenty of tables close to electric outlets, one big table for a group, and a nice couch to the side; which along with the free wifi is pretty much everything that you can ask for in coffeehouse ambiance.","aesthetic: decor; purpose: outlets, wifi; comfort: couch"
+YwN7iT8dIg7cyF6YRyRyBw,1,Usually about 2 people working at all times.,none
+DPSBVMThiORzi0soz3s6xA,0,Finally came here to try the honey macha waffles that everyone was talking about.,character: trendy
+Iv1qmxhfHV2Qx41ix7t75Q,3,There are a few café tables outside with a view of city hall.,none
+DxJfq8cEqHiJR8eYZXuC_w,3,"Great place to:
+Bring kids
+Stop on an Old City Walk
+Drown your sorrows in dairy!",purpose: hang out
+zVCt2q5VSBmf47SXT1KSvQ,3,The Har Gow (shrimp dumplings) are delicious.,none
+6u_zK-2ELhF40EvwBkBnAA,2,Service was fast and friendly.,none
+TpNtcEaungCPGtUNhchE4g,0,If you're not already blown away by the second you walk in (cutest decor ever) you will be by the food!,aesthetic: decor
+ni9oTIC_YgsdHFWQosOHnw,0,"Great coffee, great old decor, this place seems authentic, and as I like to compare gourmet coffee shops with Starbucks, this one beats Starbucks easily.","aesthetic: vintage, decor"
+tIb3n95-3tKgC_dtjoxGvA,6,I thought it was awesome!,none
+gWyGCmUg9_DK3zVgis6ZAg,13,"Would recommend trying, definitely better than dunkin donuts.",none
+zdofc_De0PNwxtsRAI97QQ,3,I got the orange blossom pistachio donut.,none
+FUPKvYy1b82Dxqo8holOMg,1,"I have to say though, there's a lot of similarities with Spot Dessert Bar...hmm...
+
+My gf and I came here for dessert after dinner in Chinatown.",none
+Qk3re5__KXDOu5HEDPp1KA,3,"The place itself is a great mix of neighborhood locals and students, old and young, and the decor is comfy, Ethiopian-themed, and inviting.","aesthetic: decor; character: locals; comfort: comfy, inviting"
+tyYHMWDLC23QF3WUa58RPA,3,"Other than that, I enjoyed the music there and thought it'd be a perfect place to study!",noise_energy: music; purpose: study
+RaEWN_fuCrMYNE6_Uz1xhg,4,"I have always asked for extra syrup, which they never include.",none
+PV6yd76bdGp5RdsMjzdvqQ,5,"But, I will definitely be back for more!",none
+lf_cxi1GwpFKhVS555aJNw,0,"This quiet location offers a small coffee shop area, so you might need to wait for a table.",noise_energy: quiet
+3F2GUKmaSog9_HsYzXD7pA,3,Subway tiles accent the walls and columns throughout the space which gives it an upscale terminal/market vibe.,aesthetic: industrial; character: upscale
+lEuw0R4JDwt5xhSZ33_zsw,3,"ps - if you are looking for a place to do work with a laptop, it usually isn't that hard to get a table and this is a great place to do it.",purpose: laptop
+nC-cIoFSZI-9-O6SpJA_rA,0,"Philly Staple
+Great wine, beer and tapas
+Vibe is perfect-great music, friendly staff...I have to admit it has been a year since I have been here but this is always a must for me when in Philly.",noise_energy: music
+jBZlmHYgkHaJIwq-OyZY9w,1,"It wasn't because of the upscale location, nestled directly across from Philadelphia's Rittenhouse Square Park.",character: upscale
+P4AyzRAngPOLJaM4wpI5nw,2,"I guess I don't go here at hipster'o'clock, because it seems to attract all ages.",character: hipster
+hsuaH3S3Y1CipRzoyocL5w,16,Love the balance of ingredients and perfect dressed bites I get here!,none
+VyT9FUILu_Opup9KrPOJlg,0,A great hidden date night spot.,purpose: date night; character: hidden gem
+ynNUkLmBZZ78fpklZ9b-IA,7,Bi-level interior and very quiet.,noise_energy: quiet
+FSU6zkGj1-qwbPHzv33w1Q,0,I'm not sure how I missed this place when I started working in the neighborhood a year ago.,none
+BsPiVdK2udtyGDlJQxbgGA,5,What really disappointed me was the level of cleanliness.,none
+TSdNVv0qPDVZXSKsVtZXmQ,3,"Definitely the ""meeting place"" in Fishtown.",purpose: meeting
+8LYQE05l_-3eph-XPfpmrg,0,Their bubble tea is so good and they were so packed when I arrive.,noise_energy: crowded
+7xN5-BRSZxbsI8yxOB3eKA,1,"First time I was by myself and wanted to sit at the bar-- the bar was wide open but they weren't seating anyone because ""the kitchen was backed up"" so I was told I had to wait 30 minutes...",none
+UuHqAtpbgDM9DXr1InBIeg,8,Her sole novel was about the people of West Philadelphia.,none
+I-HrIN0OcJQ3U1fISHLFWg,2,Not noisy when I was here.,noise_energy: noisy
+OktoYzt9fc14bARJXtAVxA,3,To drink it black - you know it's good!,none
+ynJ2rV_ZlBEL3KWpaHA43w,2,The people are so kind.,none
+AF6ns0Gxu1ERyulhEns_YA,1,Restaurant offers outdoor seating and is super affordable.,none
+ags_G_qpYJ_auACollCY2A,4,"Very laid back, and super affordable!",comfort: laid back
+bjn26HwUWP3RmwrQSgvl4g,0,A small coffee shop that gives off a hipster vibe.,character: hipster
+G_z_bkEABn-7VYPjmE23vA,1,"They open early, have a quiet and cozy atmosphere, and serve consistently delicious, comforting food.",noise_energy: quiet; comfort: cozy
+o6xl8Fk3Xpe_kaLg8e0IZg,22,One friend kept raving about how amazing the nutella flavor came through in the creamy gelato.,none
+3NYQdyqfSx9I3P3QQwxTiw,0,Beautiful new coffee shop that really breaks away from the grab-and-go atmosphere of a Starbucks for a much more relaxing setting with lounge seating that perfectly captures the chilled vibes of Croatian coffee culture.,"aesthetic: aesthetic; pace: grab-and-go, linger; comfort: laid-back"
+ouPrFk_eBP9e_Z5nsgYSaw,3,And that was just the sample.,none
+6TEa-ahFZaDx4mTlvDM5cQ,1,The whole experience is fantastic along with their vintage decor.,"aesthetic: vintage, decor"
+tAcohMq5zEPHtwPJJIMUwQ,0,"Time: 
+
+Aug. 28 2020, Late night around 10:30 PM
+
+Right now during COVID Sampan & Double Knot are doing a joint outdoor dining menu, so it's a great time if you were like me and wanted to try out both restaurants.",none
+3oP2M_wU4P57wl78gI1y2Q,3,The bar was extremely crowded and the ambiance was lively and full of color.,"noise_energy: crowded, lively; aesthetic: artsy"
+Ah3o15PdWcP2P1eDFCAK-Q,0,"Very nice inviting cafe..great coffee and yummy baked items ..They sell sandwiches too ..I didn't try them today but the descriptions seem most promising and whomever the young lady is working the counter today at about 3 pm today was most friendly and helpful .also very polite and professional as well ..seems like a great place to socialize, study or work too",comfort: inviting
+4N2xYwIEWhHAEVl4SlJdAg,3,The complementary assortment of bread served is phenomenal.,none
+iMEOhechCV8biUVRQeYUOg,3,The ambiance is lively and fun.,noise_energy: lively
+yhdbkT0pmOyI63T9fRWbDg,0,"Yesss, the bakery is open and with my favorite worker lol.",none
+V159gJG1fVoEr4iSWF4ufQ,14,Put hash browns inside my eggs and you know one of the keys to my soul.,none
+1gV3xJhUl_gdBB58StdVxg,1,Will never go to another one of these.,none
+-iSeZ-Vozh_0lSxACF4UEw,13,"I wish I would have come when they opened rather than 5PM, because I have a hunch they would have been that much better!!!!",none
+QfSkYK2lq1aQiOrjgQijuQ,1,It has a bit of a hipster vibe and diner feel.,aesthetic: vintage; character: hipster
+QPVvBF7nn0zibvPJa3AIFA,0,This is my husband's favorite brunch place.,none
+HJKxzZCVYiXZmv9Ov41sug,16,The walls are bright lime green and after a while the pop music videos that are played gets repetitive and headache inducing.,noise_energy: music; aesthetic: decor
+fKNojVV0dH0HazzczU7hLg,5,Also the music they play is on point,noise_energy: music
+2QjAIX_ig1iIJprQBIOQnw,28,Moms with sleeping babies.,noise_energy: quiet
+sA9nXw8R_lMkjqWylBtOnA,3,"This place is the perfect little neighborhood coffee shop- it's ADORABLE, cozy (but secretly spacious) and the staff are super friendly!",aesthetic: aesthetic; character: locals; comfort: cozy
+clP1N_CV-wPF6sfyy_5fVA,10,They have a couple decks of cards and some games to play with friends.,purpose: hang out
+iPEUN9sT4Uhf6uOYHUBlvw,12,"In reading the reviews, I noticed some people have challenges with the people that work there and owner.",none
+YTYtbjmSdsRlYNstNdlCaA,0,Parc never disappoints me.,none
+41b0qgF9LNDtsQcEyiRyUA,5,I really like the aesthetic and vibe of the cafe so I will definitely be coming back.,aesthetic: aesthetic
+RypWwhXcRoMNCZVGwY-60Q,0,The place is slightly small so it's not the best for a large hangout but perfect for a cosy Meetup with one or two friends.,"purpose: hang out, meeting; comfort: cosy"
+89HEnbPdwif8Zu9Khrj7Iw,0,This is an excellent hideaway /hidden gem- Tucked next to a car wash and a chinese take out this restaurant's tasty food and courteous service are each an oasis in  Wayne avenue's fast food lined desert.,character: hidden gem
+d5OImFbjcYfQZXFSja-gGg,5,Both my boyfriend and I were impressed with the draft list as well as the inventive cocktail and fresh juice options.,none
+fIdjbPnFg5wlsscsPNVo7Q,0,"Miles Table is a cute little Café that does takeout, curbside pickup, and outdoor dining.",aesthetic: aesthetic; pace: takeout
+Qmir_tkXgi1qz-MNiSiYlw,5,"Atmosphere is still nice: very pretty, with big windows and shiny and clean.",aesthetic: aesthetic; light: windows
+69U5EZB5ZbNTilOv3my-Lg,3,"I do wish they had wifi and outlets so I could work here, but otherwise a great place.","purpose: wifi, outlets"
+Dg5L8fyXKDWz6AqnoWMhVA,3,"When you first walk in, to the left there is a counter in front of the windows with some chairs and outlets.",purpose: outlets; light: windows
+1cwu8dQpu-BN-Zr77L8cTg,10,"Many tables are set up to be communal, which doesn't bother me in the slightest, but may bother others.",purpose: hang out
+TstfEQn1pUZKFEqBM_tV3A,4,"Still, I held my patience because I thought maybe they forgot.",none
+J4P3Mw0Zhi2n25T4MXnfKw,10,They also sell their jams too!,none
+duUw3lqfCHR3Nip_MFYyLw,3,When you walk in the ambience is very classy/ clean and upscale.,aesthetic: aesthetic; character: upscale
+32-2sUQ8WSOWD_mKb2SELg,6,This is monitored based on how busy they are and on the size of your party.,noise_energy: busy
+3ZYhioQ9Yy3nZm0SJAIQIA,6,I feel as if they really picked sides (the wrong side) when they covered all the electrical outlets.,purpose: outlets
+-TQz5UME46JE02w5CXbzYA,4,The key to a good croissant is that it must be both delicate and chewy... light on the tongue yet deep in buttery flavor... airy yet substantial.,none
+vcGkLfD5Dma7wE1OhR5v7Q,6,It's not the most cozy.,comfort: cozy
+eMjSzeDMd8jFnUa0Ahu8FA,5,The only thing is you may have to wait for a good seat as this is a popular spot for locals.,noise_energy: busy; character: locals
+r3nHnvDVhCo4GGhoJbNiVQ,14,"If you're new to town and really want to meet some Bmore ave locals, come here.",character: locals
+--KuP6ekSCQri0ztfyzrFg,46,"Lastly, I love the smell of this place (coconut milk heaven), the EDM they ALWAYS play on the wall mounted TV, the cozy red sofa against the wall, and the fact that most drinks cost $4.26 but they only charge you $4.25 to avoid the extra penny (dude, how can you keep doing this?","noise_energy: music; comfort: cozy, sofa"
+pDsg3Ch31k-1KBexBhnMWw,11,To sum up everything: AMAZING.,none
+dBuAi26utyQZNr-QjhHXEg,2,Most got the baguette pizza.,none
+0PUV-yT1ufk3I2OG87CLNA,7,"I had a small warm cider, (with cinnamon as per a staff member's selection) which was the perfect partner to one of the new plays I'd just purchased.",none
+9L0rhEbtcD2d9UrCVVCN5g,2,"It was creamy without being overly rich, and the corn was perfectly crisp and fresh.",none
+zxRS9lQS7jKAQmMIHE_Pww,19,"Oh, one note on the no wi-fi... it's really nice to go somewhere these days and, instead of pushing buttons staring blankly into a dull screen, see people smiling, laughing, drinking and looking into each other's eyes, really communicating, having a great time with each other!",purpose: wi-fi
+PgYGqXyS90VeiDsA9HOHHA,2,"The sandwiches have a very distinct taste that's hard to describe, but it keeps myself and everyone in my office coming back for more.",none
+3LpH_tTtxZN_NPvcPgAL8g,8,"I got a single scoop in a dish, which was actually a chinese takeout container (OK, the container itself said it was for ice cream, but you get the idea); my husband got a double scoop in a sugar cone.",none
+IaKUq46hlSOSDwOQbb_aKQ,3,"If you're seated in the first room off the elevator, and it's a busy night, sit quietly and listen.","noise_energy: busy, quiet"
+ktmib6ccuJqwEpLY55qoDQ,15,How good a recommendation is that from a former Texan?,none
+iGrm2aZfuEF7tF9uiQ2Uyw,7,"The pastry was good too, but I had just one bite and took the rest to go.",none
+2HjOcL-8RpHGefffaLkfzQ,0,"This place can be very busy, but for good reason!",noise_energy: busy
+KaIog_zmnimSAQS4rRhkRQ,6,"The manager was kind enough to take it off our bill, which was nice since we didn't eat the hummus but did eat quite a bit of the accoutrements!",none
+yuLbFvfLtmbFwelm03u1Hg,3,And this is how they will make your drinks during busy nights.,none
+7DbgvlejUjpdeX67hJfRZQ,2,"Big tables, a nice hustle-and-bustle, but I found that I was still able to focus and do some studying.","noise_energy: busy, lively; purpose: studying"
+1zh4AzhnQD_Y4QGQjUsizg,0,Went with 3 friends.,none
+qV5QwJR6Ap8Zz_P7lCFCMg,5,"Really relaxing place, big floor to ceiling windows, and the staff is super friendly.",light: windows; comfort: laid back
+FraNMu-sdxEmx8AMjPMGow,0,Tria is a favorite spot of mine to not only eat but also enjoy unique...even bucket list quality beers.,none
+d0gJ8yUQVDa-CkJbDlStfw,2,I ordered their french only soup and it was delicious!,none
+_j2wAvGkbv2N78j4XV9Vvw,3,Open early and stays open fairly late.,none
+rz0lwflQkvAi39nuKAqpWA,5,There seems to be too much room dedicated to seating and so little for product which is not visibly and lusciously displayed as in the town locals.,aesthetic: decor
+KvxRFrjU81Aex6LzYHy1dw,0,This cozy place has really good food and great cocktails.,comfort: cozy
+1SCI10SgSf_lsBPkuirbqg,8,"We visited from a different state so the ambience was cute as they have maintained the vintage candy store look, so visit it for its history and hot chocolate, but that's it.",aesthetic: vintage; character: touristy
+V5uODPFLUQ_SpDyeH13Klg,19,If that does not satisfy your taste buds I have no idea what would!,none
+3nzLTZtgSZcTGBy4GmzqxA,6,This is a warm inviting and unpretentious place.,character: no-frills; comfort: inviting
+9nfQ-kuOm1V9A86mavx67A,5,"Dislikes:
+
+The amount of flies circling our inside table (all the doors and windows were closed in the front) made it impossible to actually enjoy the food.",none
+fmh9faPM_45SFzgOuVY-KA,16,"It was sliced thin and cooked crispy, but not burnt...definitely doesn't seem like the kind that comes out of a box.",none
+lCd1O876JefjQ7uRjphl-w,1,It turns out to be a gas fireplace.,comfort: fireplace
+UDbQ3kyG0ggevxxHj608CA,3,"It's a small and cozy restaurant, definitely felt like ""home"" for those of us who are Taiwanese :) We were so curious what was in the dishes and how they made them, and Grace didn't hesitate to explain to us.","comfort: cozy, homey"
+7Z8MrC7ToMZ5LagdnISuzA,0,Gold Standard is a nice cozy spot for quick eats.,pace: grab and go; comfort: cozy
+nT50yjXhTf1n-HlYad_P3g,8,"You are still able to get a hot donut, but most of the time, they will give you a speciality donut for free if they happen to have some left.",none
+-oP1q_1Vx1mb7tI94Yk4jw,3,very spacious but loses the typical cozy coffee shop feel.,comfort: cozy
+8nfNidIqFlYnC6Zo2bqoYw,0,Tria has the best tasting Beet Salad in the city.,none
+mB9vIPrP4A4-p34akI-xyw,11,"The service was very friendly if on the slow side, but it was understandable given the busy night at the full restaurant.",noise_energy: busy
+9hrBapPKYdafSn2Syq-tkA,5,"The owners and workers are the friendliest, and give the shop a homey feel.",comfort: homey
+tx1QSkc3elEgyFiNlRJe1g,0,"Thank you Aimee and Starr for finally giving the neighborhood a healthy, convenient, and adorable place for breakfast and lunch!",aesthetic: aesthetic
+SrGi1_eRK1AKmRkL2TsJ1g,1,"Greenstreet is at the extremely small end of cozy, but they totally make it work with the bright walls inside and plenty of seating outside (better for the summer months, of course).",aesthetic: decor; light: airy; comfort: cozy
+k5VRWSzyp1aAGv2vp55njg,24,"For a place that gives off an upscale coffee vibe, the coffee was bitter yet weak (My Americano).",character: upscale
+T__fsW4hDJGxJyc0u_XxOQ,0,"I'm so sad they moved to a further location, but because they are so good, they deserve to still have this review.",none
+P2ts5D0IywyKjkI-Hqiz5w,2,"It's not and it is very busy in there, so no biggie, I wait like everyone else.",noise_energy: busy
+tWhF7CYLK5JaSIB_lc6xSg,2,It tends to get crowded really easily and the elongated set up of the shop makes it feel more claustrophobic for the number of people it can actually contain.,noise_energy: crowded
+E9ZP1b5ga5k7A2xa3oDrSQ,0,$35 brunch menu and affordable drinks not that the service was bad but they lack professional training and decor was a little outdated otherwise entrees were pretty good (crab cake benedict and fish of the day) but chefs/dessert table just had mediocre options I would suggest simply eating there for one of the best views of philly,aesthetic: decor
+6q39WCCS0688ccqEefQJfg,14,We ended up requesting to try some of their bread free of charge and it came with a truffle oil balsamic esq dipping sauce...let's just say I'm still thinking about this bread.,none
+vz7GKcAB1PvFQWBmDlpe1g,5,"You pay up front at the counter right away, so I guess that's why service isn't so good (they must have good hourly and not have to rely on tips), but being a good person I tipped 20%.",comfort: laid back
+VJ1tDOdCJPhMV33-xaxFvg,4,"The store itself is adorable, I love the presentation of each candy (particularly the jars of brightly colored gummies)... but some music would be nice!",noise_energy: music; aesthetic: aesthetic
+-LUuRwWGYZwgOFdHBZls0A,2,"I love how the menu items are made to order, since I usually have an odd request like American cheese on my eggs.",none
+zLYZJ_BuGe4NHSu5QuPm3A,1,"A nice seating area in the back, which was super crowded when we went around 1pm.",noise_energy: crowded
+dkP3RHAdpnBE6tYCZb-3rA,1,"Inspired from a local boy who wanted to be like his parents and drink an ""espresso"" the shop created this drink, which includes steamed milk in an espresso cup for only $1.",none
+8HO-buugBs65YQUwJjH6Pw,2,"It wasn't too busy when we got there (a bit of a surprise on a Saturday afternoon), but it did fill up quickly.",noise_energy: busy
+xUf1GbwTyJg3HwagYP5jxA,4,"""Um...it's the one that has the 'M' written on it.""",none
+0Y8lo-OY-d1WMH0Rek5K1w,4,"I wish the music played less loudly because of studying ability, but I do understand that it's actually a cafe and not a library.","noise_energy: music, loud; purpose: studying"
+xV8CC1le9njPyM5h9Bi5kw,4,All served over freshly shaved ice and syrup.,none
+XCVToYQrRv_rskyQHB8sKA,12,"Service: B+
+Taste: B+",none
+efZEWFOuq2Fh_wAU9Dj-9g,7,"Now the cons: For such a pricey place, the wait staff is a little rude.",none
+nPZMCnvDwtTKSnppnRXQtA,2,"Our order consisted of an Iced Pumpkin Spice Latte, an Iced Lavender Vanilla Latte, and a S'mores Bar.",none
+lp6SUZT_n9DtWm7OvbfELA,0,The first thing you notice about walnut st cafe is the beautiful decor.,aesthetic: decor
+45kCkwMFNlARFuOznYA8IQ,10,Graces does it well.,none
+9dyV0gqbtTzzOBm05JAHhg,4,"There are a bunch of couches and tables, and a bookshelf filled with all sorts of random books.",aesthetic: decor; comfort: couches
+hmWm-_ARWBFgGS4S18A3fA,8,This place only accepts cash so make sure you bring some.,none
+vw9Xoxre-qOtZMmrY8yyfQ,0,Our wedding flowers were beyond gorgeous!,none
+A794h-P1EnHR68DEqw5qEg,1,First problem--NO OUTLETS for laptop.,"purpose: outlets, laptop"
+4ic3yr8j43jam4KdNOMGbw,4,"Okay, so the crowd and the necessary crowd control is by far the worst aspect of this place.",noise_energy: crowded
+B7IHmko4ug4tIaWVrjzXGA,2,Staff are always friendly & helpful no matter how busy they get.,none
+eyv1c4_VYd-3rwNW3Q7vXA,5,It was Christmas eve so we expected it to be rather busy however we got lucky and scored seats at the bar last minute.,noise_energy: busy
+oJuewjCINosd5yfNvbpRrA,7,"the sunflower seed caesar is mostly kale based, finely chopped, and mixed with a lighter hue of romaine.",none
+yKrUI7aDKkANHCFveTtexw,9,"Overall, an inviting, comfortable, European'esque atmosphere.","aesthetic: aesthetic; comfort: inviting, comfy"
+Uz4cuk5DfIKHMMUmOA_VNA,0,"Good coffee, fine breakfast in a very cute, cozy atmosphere.",aesthetic: aesthetic; comfort: cozy
+lBOGa0q9kqXEzLtMKE2fXg,5,Plenty of 2-people tables with outlets all around the building.,purpose: outlets
+Yf7iHPsZ3P7ZyFEvFVMqzA,3,Didn't get to stay for the love music but I would like to go back the next time I'm in town for the music portion,noise_energy: music
+OEuzeKYv6tNhNTOzTAcDwA,8,"It's BYO and I imagine with the music and some bottles on a weekend night, it's a lively atmosphere!","noise_energy: music, lively"
+LHOl_EFU8P-kfKQ_7-8tpA,1,The people are nice and the atmosphere is warm and inviting.,comfort: inviting
+82kE-BHLaITrG8uoYnwJMA,9,(Great reason to never go back) Will only go if someone makes me and I will not have coffee.,none
+p2MXUxH-4ve_9mcs-BrPRQ,2,Many more attractive options in the area.,none
+5G5iNeiU9zdoOxvNU-tCXA,2,Prior to arriving I called the hostess to make a note that it was his Birthday so I didn't have to say something to my waiter & make it obvious since I was trying to surprise him.,none
+ZM2aV1JqDcuYWDj8uKlHgg,3,It's rather stressing and anxiety-inducing at 9 PM to have to listen to hard core rock at loud volumes as well as this employee's enthusiastic singing along to the music while trying to do work.,"noise_energy: music, loud; purpose: study"
+D7CpgreMWNnw6GnPU0EkQQ,8,"Also, when I ordered coffee I noticed shots of espresso just sitting on the counter and when I ordered my iced americano they just dumped in one of the shots in the line that were just sitting there for an amount of time unbeknownst to me.",none
+q8Ua02RhN_cfLAz7N-RJcg,6,The windows provide airiness but the two door system seems a bit too much?,"light: windows, airy"
+Yncqj-bcpvN_khUvZqwujg,3,The Tots: the tots themselves were really good (like deep fried mashed potatoes) but the rest of the dish was just ok.,none
+GgkgWMTT5BJDO_A4jbXpSQ,2,The ambiance is very nice I love the little cactus plants all around the restaurant.,aesthetic: plants
+Kc_3Evyz5aTEaWzaOpCKvQ,0,"this place is a little bit of a hipster mecca which isn't the best thing you could be in my eyes, but i know some people like that!",character: hipster
+UD4jIT1nfHFZd74p3KMj_w,4,I got their daily special - Eggs Benedict with Smoked Salmon.,none
+pxLm-1zCXe4wGo6XjaMR7A,2,The crust is relatively thin yet airy and crispy.,none
+1Z4HCrzGY5URVFpAwX7v5w,1,"Don't get me wrong, his restaurants are kind of cool, but I like the style of Parc as it is.",aesthetic: aesthetic
+UAg4On2MU8uMuC5sNIGXXg,10,Only problem with that is it can get super packed so wouldn't be the most fun to hang out there when it's crowded.,noise_energy: crowded; purpose: hang out
+CDh3ZvIA4lcI_1ueAdyDSg,1,I'm certain that an explanation for the terrible service is that the cashier wasn't properly trained.,none
+13suP8-l_dsYm4Q25pZtbQ,3,"The first time I got the chicken mixed, half spicy and half Soy.",none
+xZH-0lavSXAA4TftTGwcIw,1,"Plus, who can't respect La Columbe?",none
+0628mf8ZTqE4iP7Eb52Y_A,4,We woke up early on Monday to try it out.,none
+fDnCu5WduxIulvEuVgD0qg,9,only downside is they don't have wifi!,purpose: wifi
+Ws7zBJhVPJHHztwIiYGt3w,15,The adult that I am also digs the free wifi and the good number of spots at which to plug in my laptop.,"purpose: wifi, laptop"
+7b3JGemWIb7aBpDlukP11Q,1,The place was small but cozy.,comfort: cozy
+bpqmOFEiGX5Ii6jE8N-Ncw,0,BEST BRUNCH IN PHILADELPHIA.,none
