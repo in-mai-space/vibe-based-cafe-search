@@ -2,13 +2,15 @@ from pathlib import Path
 
 import typer
 
-from cafe import data, evaluate, labels, search
+from cafe import data, evaluate, labels, llm_labels, search
 
 app = typer.Typer(help="Vibe-based search for Philadelphia cafes.", no_args_is_help=True)
 data_app = typer.Typer(help="Get and check the shared data.", no_args_is_help=True)
 app.add_typer(data_app, name="data")
 labels_app = typer.Typer(help="Make and check the hand-labeled test set.", no_args_is_help=True)
 app.add_typer(labels_app, name="labels")
+llm_app = typer.Typer(help="Sentence sheets for LLM labeling (B+).", no_args_is_help=True)
+app.add_typer(llm_app, name="llm")
 
 
 @app.command()
@@ -103,3 +105,10 @@ def check_labels() -> None:
         typer.echo("lexicon_sentences.csv: dimension: words from lexicon.json, e.g.")
         typer.echo("                       noise_energy: quiet, busy; pace: grab and go")
         raise typer.Exit(code=1)
+
+
+@llm_app.command("sample")
+def llm_sample() -> None:
+    """Write the 500 training sentences and the 100 test sentences into labels/llm/."""
+    write_label_sheet(llm_labels.sample_training_sentences(), llm_labels.TRAIN_SENTENCES)
+    write_label_sheet(llm_labels.test_sentences_sheet(), llm_labels.TEST_SENTENCES)

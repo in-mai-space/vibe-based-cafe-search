@@ -44,6 +44,7 @@
 | `mise run sample-random-sentences` | Pick 50 random sentences into `labels/test_set/random_sentences.csv` |
 | `mise run sample-lexicon-sentences` | Pick 50 sentences containing a lexicon term into `labels/test_set/lexicon_sentences.csv` |
 | `mise run check-labels` | Check every sentence has a valid label (random: `comfort; light`; lexicon: `noise_energy: quiet, busy; pace: grab and go` using words from `lexicon.json`; or `none`) |
+| `mise run llm-sample` | Write 500 training sentences (none from the test set) and the 100 test sentences into `labels/llm/` |
 | `mise run lint` | Find code problems (ruff) |
 | `mise run format` | Auto-format code (ruff) |
 | `mise run test` | Run tests (pytest) |
