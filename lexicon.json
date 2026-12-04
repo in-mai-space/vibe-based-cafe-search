@@ -2,7 +2,7 @@
   "noise_energy": ["quiet", "peaceful", "loud", "noisy", "music", "crowded", "busy", "lively"],
   "aesthetic": ["aesthetic", "decor", "décor", "plants", "flowers", "exposed brick", "vintage", "thrifted", "minimalist", "industrial", "artsy", "murals"],
   "purpose": ["laptop", "laptops", "outlets", "wifi", "wi-fi", "study", "studying", "meeting", "hang out", "date night"],
-  "pace": ["grab and go", "grab-and-go", "takeout", "take-out", "in and out", "linger", "time limit", "time limits"],
+  "pace": ["grab and go", "grab-and-go", "takeout", "take-out", "in and out", "linger"],
   "light": ["natural light", "sunlight", "sunny", "windows", "dimly lit", "dim lighting", "candles", "candlelit", "airy"],
   "character": ["trendy", "hipster", "hidden gem", "instagram", "upscale", "touristy", "locals", "no-frills", "no frills"],
   "comfort": ["cozy", "cosy", "comfy", "couch", "couches", "sofa", "armchairs", "fireplace", "homey", "inviting", "laid back", "laid-back"]
