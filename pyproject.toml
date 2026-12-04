@@ -5,8 +5,10 @@ description = "Vibe-based search for Philadelphia cafes (Yelp reviews)"
 readme = "README.md"
 requires-python = ">=3.11,<3.12"
 dependencies = [
+    "bm25s>=0.3.17",
     "gdown",
     "pandas",
+    "pystemmer>=3.1.0",
     "typer>=0.29.3",
 ]
 

@@ -1,12 +1,45 @@
+from pathlib import Path
+
 import typer
 
-from cafe import data, labels
+from cafe import data, evaluate, labels, search
 
 app = typer.Typer(help="Vibe-based search for Philadelphia cafes.", no_args_is_help=True)
 data_app = typer.Typer(help="Get and check the shared data.", no_args_is_help=True)
 app.add_typer(data_app, name="data")
 labels_app = typer.Typer(help="Make and check the hand-labeled test set.", no_args_is_help=True)
 app.add_typer(labels_app, name="labels")
+
+
+@app.command()
+def bm25(
+    output: Path = search.RUNS_DIR / "bm25.run",
+    queries: Path = search.QUERIES_FILE,
+    k: int = 5,
+) -> None:
+    """Rank cafes (all reviews joined into one document) with BM25 and write a TREC run file."""
+    doc_ids, docs = search.load_cafe_docs()
+    hits = search.bm25_search(doc_ids, docs, search.load_queries(queries), k=k)
+    search.write_run(hits, output, run_tag="bm25")
+    typer.echo(f"wrote {len(hits)} lines to {output}")
+
+
+@app.command("eval")
+def eval_command(
+    qrels: Path,
+    runs: list[Path],
+    k: int = 5,
+) -> None:
+    """Compute P@k (grades 1-2), P@k-strict (grade 2 only) and nDCG@k for each run file."""
+    judgments = evaluate.read_qrels(qrels)
+    for run_path in runs:
+        scores = evaluate.evaluate(judgments, evaluate.read_run(run_path), k)
+        metrics = list(next(iter(scores.values())))
+        typer.echo(f"\n{run_path.name}")
+        typer.echo(f"{'query':>6}" + "".join(f"  {m:>10}" for m in metrics))
+        rows = {**scores, "mean": evaluate.mean_scores(scores)}
+        for query_id, s in rows.items():
+            typer.echo(f"{query_id:>6}" + "".join(f"  {s[m]:>10.3f}" for m in metrics))
 
 
 @data_app.command()
