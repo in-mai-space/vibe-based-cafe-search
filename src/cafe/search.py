@@ -31,6 +31,12 @@ def load_cafe_docs(data_dir: Path = DATA_DIR) -> tuple[list[str], list[str]]:
     return docs.index.tolist(), docs.tolist()
 
 
+def load_docs_csv(path: Path) -> tuple[list[str], list[str]]:
+    """Read a CSV with one row per cafe and `business_id`, `text` columns."""
+    docs = pd.read_csv(path, usecols=["business_id", "text"])
+    return docs["business_id"].tolist(), docs["text"].fillna("").tolist()
+
+
 def tokenize(texts: list[str]):
     return bm25s.tokenize(
         texts, stopwords="en", stemmer=Stemmer.Stemmer("english"), show_progress=False
