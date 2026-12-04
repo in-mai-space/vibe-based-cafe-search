@@ -1,33 +1,6 @@
 # LLM labels
 
-| | |
-|---|---|
-| Model | Claude Opus 5.5 (`claude-opus-5-5`) |
-| How | Labeled in a Claude Code chat session, not through the API |
-| Date | 2026-12-04 |
-| Files | `train_sentences.csv` (500), `test_sentences.csv` (100) |
-| Sampling | `mise run llm-sample`: 250 random + 250 lexicon-matching sentences, none from the test set, seed 42 |
-
-## Caveats
-
-- The same model also drafted the human test labels in `labels/test_set/`, so LLM-vs-human agreement on the 100 test sentences is likely inflated.
-- The session had the whole conversation as context, not only the prompt below.
-- No token counts or cost, since nothing went through the API.
-
-## Label counts
-
-A sentence can have several dimensions, so columns add up to more than the row count.
-
-| Label | Train | Test |
-|---|---|---|
-| `noise_energy` | 90 | 18 |
-| `aesthetic` | 65 | 11 |
-| `purpose` | 71 | 20 |
-| `pace` | 22 | 7 |
-| `light` | 17 | 3 |
-| `character` | 36 | 6 |
-| `comfort` | 62 | 10 |
-| `none` | 234 | 49 |
+Model: Claude Opus 5.5 (`claude-opus-5-5`)
 
 ## Prompt
 
