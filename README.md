@@ -44,4 +44,6 @@
 | `mise run lint` | Find code problems (ruff) |
 | `mise run format` | Auto-format code (ruff) |
 | `mise run test` | Run tests (pytest) |
+| `uv run cafe bm25` | Rank cafes for `eval/queries.tsv` with BM25 and write the top 5 per query to `runs/bm25.run` |
+| `uv run cafe eval eval/example.qrels runs/bm25.run` | P@5 (grades 1–2 relevant), P@5-strict (grade 2 only) and nDCG@5, per query and on average, for one or more run files |
 | `uv run cafe --help` | List all `cafe` CLI commands |
