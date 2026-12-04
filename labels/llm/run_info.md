@@ -1,8 +1,6 @@
-# LLM labels
+# Prompt
 
-Model: Claude Opus 5.5 (`claude-opus-5-5`)
-
-## Prompt
+Model: Claude Opus 5.5
 
 You label sentences from Yelp reviews of Philadelphia cafes by the cafe atmosphere ("vibe") they describe.
 
@@ -18,7 +16,7 @@ Pick every dimension the sentence gives evidence for:
 
 Use `none` when the sentence says nothing about the atmosphere.
 
-### Format
+## Format
 
 `dimension: words; dimension: words`. Words are separated by `, ` and must come from `lexicon.json` under that dimension. Pick the closest lexicon word for what the sentence means. If no lexicon word fits, drop that dimension. If no dimension is left, the label is `none`.
 
@@ -30,7 +28,7 @@ Use `none` when the sentence says nothing about the atmosphere.
 - character: trendy, hipster, hidden gem, instagram, upscale, touristy, locals, no-frills, no frills
 - comfort: cozy, cosy, comfy, couch, couches, sofa, armchairs, fireplace, homey, inviting, laid back, laid-back
 
-### Rules
+## Rules
 
 - Label what the sentence means, not the words it uses. "It wasn't busy" is noise_energy.
 - Watch for sarcasm. "Cozy, if you like being elbow to elbow with strangers" is about crowding.
@@ -39,7 +37,7 @@ Use `none` when the sentence says nothing about the atmosphere.
 - Takeout as packaging ("a cute takeout box") is `none`.
 - `none` is never combined with a dimension.
 
-### Examples
+## Examples
 
 | Sentence | Label |
 |---|---|
