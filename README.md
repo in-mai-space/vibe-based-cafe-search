@@ -1,1 +1,47 @@
 # information-retrieval
+
+## Setup
+
+1. Install mise.
+
+   | OS | Command |
+   |---|---|
+   | Mac | `brew install mise` |
+   | Linux / WSL | `curl https://mise.run \| sh` |
+   | Windows | `winget install jdx.mise` |
+
+2. Install Python and uv.
+
+   ```bash
+   mise trust && mise install
+   ```
+
+3. Install packages and git hooks.
+
+   ```bash
+   mise run setup
+   ```
+
+4. Download the data into `data/`.
+
+   ```bash
+   mise run data
+   ```
+
+5. Check the data. It should end with `all 7 checks passed`.
+
+   ```bash
+   mise run check-data
+   ```
+
+## Commands
+
+| Command | What it does |
+|---|---|
+| `mise run setup` | Install packages and git hooks |
+| `mise run data` | Download the CSVs from the shared Drive into `data/` |
+| `mise run check-data` | Check row counts and that IDs link up across files |
+| `mise run lint` | Find code problems (ruff) |
+| `mise run format` | Auto-format code (ruff) |
+| `mise run test` | Run tests (pytest) |
+| `uv run cafe --help` | List all `cafe` CLI commands |

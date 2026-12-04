@@ -1,0 +1,28 @@
+[tools]
+python = "3.11"
+uv = "latest"
+
+[tasks.setup]
+description = "Install packages from uv.lock and add git hooks"
+run = ["uv sync", "uv run pre-commit install"]
+
+[tasks.data]
+description = "Download the cafe CSVs from the shared Drive into data/"
+run = "uv run cafe data download"
+
+[tasks.check-data]
+description = "Check row counts and that IDs link up across files"
+run = "uv run cafe data check"
+
+[tasks.lint]
+description = "Find code problems with ruff"
+run = "uv run ruff check ."
+
+[tasks.format]
+description = "Auto-format code with ruff"
+run = ["uv run ruff format .", "uv run ruff check --fix ."]
+
+[tasks.test]
+description = "Run tests with pytest"
+run = "uv run pytest"
+
