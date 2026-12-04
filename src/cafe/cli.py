@@ -1,9 +1,10 @@
 from pathlib import Path
 from typing import Annotated
 
+import pandas as pd
 import typer
 
-from cafe import data, evaluate, judging, labels, llm_labels, search
+from cafe import agreement, data, evaluate, judging, labels, llm_labels, search
 
 app = typer.Typer(help="Vibe-based search for Philadelphia cafes.", no_args_is_help=True)
 data_app = typer.Typer(help="Get and check the shared data.", no_args_is_help=True)
@@ -153,6 +154,22 @@ def check_labels() -> None:
         typer.echo("lexicon_sentences.csv: dimension: words from lexicon.json, e.g.")
         typer.echo("                       noise_energy: quiet, busy; pace: grab and go")
         raise typer.Exit(code=1)
+
+
+@labels_app.command("agreement")
+def labels_agreement(second: Path = agreement.SECOND_LABELER) -> None:
+    """Compare a second labeler's labels with the test set, using the two scoring measures."""
+    pairs = agreement.compare(
+        agreement.load_test_labels(), pd.read_csv(second, keep_default_na=False)
+    )
+    for name, rate in agreement.rates(pairs).items():
+        typer.echo(f"{name:>10} agreement: {rate:.0%} of {len(pairs)}")
+    disagreements = pairs[~pairs["exact_agree"]]
+    typer.echo(f"\n{len(disagreements)} disagreements")
+    for row in disagreements.itertuples():
+        typer.echo(
+            f"\n{row.sentence}\n  test set: {row.label_first}\n  second:   {row.label_second}"
+        )
 
 
 @llm_app.command("sample")
