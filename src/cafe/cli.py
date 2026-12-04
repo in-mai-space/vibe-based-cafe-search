@@ -1,8 +1,9 @@
 from pathlib import Path
+from typing import Annotated
 
 import typer
 
-from cafe import accuracy, data, evaluate, labels, llm_labels, search
+from cafe import accuracy, data, evaluate, judging, labels, llm_labels, search
 
 app = typer.Typer(help="Vibe-based search for Philadelphia cafes.", no_args_is_help=True)
 data_app = typer.Typer(help="Get and check the shared data.", no_args_is_help=True)
@@ -11,6 +12,48 @@ labels_app = typer.Typer(help="Make and check the hand-labeled test set.", no_ar
 app.add_typer(labels_app, name="labels")
 llm_app = typer.Typer(help="Sentence sheets for LLM labeling (B+).", no_args_is_help=True)
 app.add_typer(llm_app, name="llm")
+judging_app = typer.Typer(help="Make judging sheets and read labels back.", no_args_is_help=True)
+app.add_typer(judging_app, name="judging")
+
+EXAMPLE_QRELS = search.ROOT / "eval" / "example.qrels"
+DEFAULT_RUNS = [search.RUNS_DIR / "bm25.run", search.RUNS_DIR / "bm25_extractor_v1.run"]
+
+
+@judging_app.command()
+def sheets(
+    runs: Annotated[list[Path] | None, typer.Argument(help="Run files to pool.")] = None,
+    judged: Path = EXAMPLE_QRELS,
+    out_dir: Path = search.ROOT / "judging",
+    k: int = 5,
+) -> None:
+    """Pool each run's top k per query, drop judged cafes, and write one workbook per judge."""
+    pooled = judging.pool(
+        [evaluate.read_run(path) for path in runs or DEFAULT_RUNS], evaluate.read_qrels(judged), k
+    )
+    paths = judging.write_sheets(pooled, search.load_queries(), out_dir)
+    for judge, query_ids in judging.JUDGES.items():
+        counts = ", ".join(f"Q{q}: {len(pooled[q])}" for q in query_ids)
+        typer.echo(f"{judge}: {counts}")
+    typer.echo(f"\nwrote {len(paths)} workbooks to {out_dir}")
+
+
+@judging_app.command()
+def collect(
+    workbooks: list[Path],
+    judged: Path = EXAMPLE_QRELS,
+    output: Path = search.ROOT / "eval" / "qrels.txt",
+) -> None:
+    """Read labels from judged workbooks, add the existing labels, and write one qrels file."""
+    labels, problems = judging.read_sheets(workbooks)
+    merged, conflicts = judging.merge_qrels(evaluate.read_qrels(judged), labels)
+    for problem in problems + conflicts:
+        typer.echo(f"✗ {problem}")
+    if problems or conflicts:
+        typer.echo(f"\n{len(problems) + len(conflicts)} problems; qrels not written")
+        raise typer.Exit(code=1)
+    judging.write_qrels(merged, output)
+    total = sum(len(j) for j in merged.values())
+    typer.echo(f"wrote {total} judgments for {len(merged)} queries to {output}")
 
 
 @app.command()
@@ -18,11 +61,16 @@ def bm25(
     output: Path = search.RUNS_DIR / "bm25.run",
     queries: Path = search.QUERIES_FILE,
     k: int = 5,
+    docs: Annotated[
+        Path | None,
+        typer.Option(help="CSV with business_id,text columns. Default: each cafe's reviews."),
+    ] = None,
+    tag: Annotated[str, typer.Option(help="Run tag in the last column of the run file.")] = "bm25",
 ) -> None:
-    """Rank cafes (all reviews joined into one document) with BM25 and write a TREC run file."""
-    doc_ids, docs = search.load_cafe_docs()
-    hits = search.bm25_search(doc_ids, docs, search.load_queries(queries), k=k)
-    search.write_run(hits, output, run_tag="bm25")
+    """Rank cafes with BM25 and write a TREC run file."""
+    doc_ids, texts = search.load_docs_csv(docs) if docs else search.load_cafe_docs()
+    hits = search.bm25_search(doc_ids, texts, search.load_queries(queries), k=k)
+    search.write_run(hits, output, run_tag=tag)
     typer.echo(f"wrote {len(hits)} lines to {output}")
 
 

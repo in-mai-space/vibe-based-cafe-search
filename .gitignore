@@ -10,3 +10,11 @@ __pycache__/
 .ipynb_checkpoints/
 
 .env
+
+# CSVs in the repo root: stray data copies and notebook outputs like extractor_v1_docs.csv.
+# Shared data lives in data/; committed CSVs live in subfolders such as labels/.
+/*.csv
+
+# lock files Excel and LibreOffice create while a workbook is open
+~$*
+.~lock.*#
