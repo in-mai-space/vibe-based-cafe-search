@@ -2,7 +2,7 @@ from pathlib import Path
 
 import typer
 
-from cafe import data, evaluate, labels, llm_labels, search
+from cafe import accuracy, data, evaluate, labels, llm_labels, search
 
 app = typer.Typer(help="Vibe-based search for Philadelphia cafes.", no_args_is_help=True)
 data_app = typer.Typer(help="Get and check the shared data.", no_args_is_help=True)
@@ -105,6 +105,18 @@ def check_labels() -> None:
         typer.echo("lexicon_sentences.csv: dimension: words from lexicon.json, e.g.")
         typer.echo("                       noise_energy: quiet, busy; pace: grab and go")
         raise typer.Exit(code=1)
+
+
+@llm_app.command("accuracy")
+def llm_accuracy() -> None:
+    """Score Extractor v1 and the LLM labels against the hand-labeled test set."""
+    table = accuracy.accuracy_table(accuracy.predictions(), ["extractor_v1", "llm"])
+    typer.echo(f"{'tagger':<13} {'sample':<8} {'n':>4}  {'atmos vs none':>13}  {'exact dims':>10}")
+    for row in table.itertuples():
+        typer.echo(
+            f"{row.tagger:<13} {row.sample:<8} {row.n:>4}  "
+            f"{row.atmosphere_vs_none:>13.0%}  {row.exact_dimensions:>10.0%}"
+        )
 
 
 @llm_app.command("sample")
