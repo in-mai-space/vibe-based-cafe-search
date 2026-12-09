@@ -3,7 +3,7 @@ from typing import Annotated
 
 import typer
 
-from cafe import accuracy, data, evaluate, judging, labels, llm_labels, search
+from cafe import accuracy, classifier, data, evaluate, judging, labels, llm_labels, search
 
 app = typer.Typer(help="Vibe-based search for Philadelphia cafes.", no_args_is_help=True)
 data_app = typer.Typer(help="Get and check the shared data.", no_args_is_help=True)
@@ -14,6 +14,10 @@ llm_app = typer.Typer(help="Sentence sheets for LLM labeling (B+).", no_args_is_
 app.add_typer(llm_app, name="llm")
 judging_app = typer.Typer(help="Make judging sheets and read labels back.", no_args_is_help=True)
 app.add_typer(judging_app, name="judging")
+classifier_app = typer.Typer(
+    help="Vibe classifier trained on the LLM labels (A-).", no_args_is_help=True
+)
+app.add_typer(classifier_app, name="classifier")
 
 EXAMPLE_QRELS = search.ROOT / "eval" / "example.qrels"
 DEFAULT_RUNS = [search.RUNS_DIR / "bm25.run", search.RUNS_DIR / "bm25_extractor_v1.run"]
@@ -172,3 +176,21 @@ def llm_sample() -> None:
     """Write the 500 training sentences and the 100 test sentences into labels/llm/."""
     write_label_sheet(llm_labels.sample_training_sentences(), llm_labels.TRAIN_SENTENCES)
     write_label_sheet(llm_labels.test_sentences_sheet(), llm_labels.TEST_SENTENCES)
+
+
+@classifier_app.command("cv")
+def classifier_cv(folds: int = classifier.FOLDS) -> None:
+    """Cross-validate the classifier on the 500 LLM-labeled training sentences."""
+    scores = classifier.cross_validate(classifier.load_training(), folds)
+    typer.echo(f"{folds}-fold cross-validation on {scores['n']} training sentences")
+    typer.echo(f"  atmosphere vs none  {scores['atmosphere_vs_none']:.0%}")
+    typer.echo(f"  exact dimensions    {scores['exact_dimensions']:.0%}")
+    typer.echo(f"  vibe term           {scores['vibe_term']:.0%}")
+
+
+@classifier_app.command("predict")
+def classifier_predict(sentences: list[str]) -> None:
+    """Train on the LLM labels and print each sentence's dimensions and vibe terms."""
+    for sentence, terms in zip(sentences, classifier.train().vibe_terms(sentences), strict=True):
+        label = "; ".join(f"{d}: {w}" for d, w in terms.items()) or labels.NONE
+        typer.echo(f"{label}\t{sentence}")
