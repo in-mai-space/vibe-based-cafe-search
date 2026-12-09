@@ -1,5 +1,7 @@
 # information-retrieval
 
+Where things are and how to rerun the results: [GUIDE.md](GUIDE.md).
+
 ## Setup
 
 1. Install mise.
