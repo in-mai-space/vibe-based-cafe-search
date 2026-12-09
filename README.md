@@ -55,4 +55,5 @@
 | `uv run cafe judging sheets` | Pool both runs' top 5 per query, drop cafes already in `eval/example.qrels`, and write one workbook per judge to `judging/` |
 | `uv run cafe judging collect judging/*.xlsx` | Read the labels back, add the existing ones, and write `eval/qrels.txt` |
 | `uv run cafe classifier predict "The couches by the fireplace are lovely."` | Train the classifier and print each sentence's dimensions and the vibe term Extractor v2 would add |
+| `mise run extractor-v2` | Run the classifier on every sentence, keep the atmosphere ones with their vibe terms added, and write one document per cafe to `extractor_v2_docs.csv` |
 | `uv run cafe --help` | List all `cafe` CLI commands |

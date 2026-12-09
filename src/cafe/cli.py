@@ -3,7 +3,17 @@ from typing import Annotated
 
 import typer
 
-from cafe import accuracy, classifier, data, evaluate, judging, labels, llm_labels, search
+from cafe import (
+    accuracy,
+    classifier,
+    data,
+    evaluate,
+    extractor_v2,
+    judging,
+    labels,
+    llm_labels,
+    search,
+)
 
 app = typer.Typer(help="Vibe-based search for Philadelphia cafes.", no_args_is_help=True)
 data_app = typer.Typer(help="Get and check the shared data.", no_args_is_help=True)
@@ -194,3 +204,11 @@ def classifier_predict(sentences: list[str]) -> None:
     for sentence, terms in zip(sentences, classifier.train().vibe_terms(sentences), strict=True):
         label = "; ".join(f"{d}: {w}" for d, w in terms.items()) or labels.NONE
         typer.echo(f"{label}\t{sentence}")
+
+
+@app.command("extractor-v2")
+def extractor_v2_command(output: Path = extractor_v2.DOCS_FILE) -> None:
+    """Keep atmosphere sentences, add their vibe terms, and write one document per cafe."""
+    read, kept, cafes = extractor_v2.run(output)
+    typer.echo(f"kept {kept:,} of {read:,} sentences ({kept / read:.0%})")
+    typer.echo(f"wrote {cafes} cafe documents to {output}")

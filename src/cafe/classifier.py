@@ -16,6 +16,7 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
+from scipy.sparse import csr_matrix, hstack
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.linear_model import LogisticRegression
 from sklearn.model_selection import KFold
@@ -24,8 +25,9 @@ from sklearn.preprocessing import MultiLabelBinarizer, normalize
 
 from cafe import accuracy, labels, llm_labels
 
-THRESHOLD = 0.5
-C = 3.0
+THRESHOLD = 0.7
+C = 10.0
+NGRAMS = (1, 2)
 FOLDS = 5
 
 
@@ -54,7 +56,9 @@ def load_training(path: Path = llm_labels.TRAIN_SENTENCES) -> pd.DataFrame:
 class VibeClassifier:
     def __init__(self, c: float = C, threshold: float = THRESHOLD):
         self.threshold = threshold
-        self.vectorizer = TfidfVectorizer(sublinear_tf=True)
+        self.vectorizer = TfidfVectorizer(sublinear_tf=True, ngram_range=NGRAMS)
+        self.patterns = accuracy.dimension_patterns(labels.load_lexicon())
+        self.lexicon_binarizer = MultiLabelBinarizer(classes=labels.DIMENSIONS).fit([])
         self.binarizer = MultiLabelBinarizer(classes=labels.DIMENSIONS)
         self.model = OneVsRestClassifier(
             LogisticRegression(C=c, class_weight="balanced", max_iter=2000)
@@ -62,7 +66,10 @@ class VibeClassifier:
 
     def fit(self, sentences: list[str], label_strings: list[str]) -> "VibeClassifier":
         features = self.vectorizer.fit_transform(sentences)
-        self.model.fit(features, self.binarizer.fit_transform(map(accuracy.parse, label_strings)))
+        self.model.fit(
+            self.with_lexicon(features, sentences),
+            self.binarizer.fit_transform(map(accuracy.parse, label_strings)),
+        )
         self._fit_centroids(features, [parse_words(label) for label in label_strings])
         return self
 
@@ -79,8 +86,13 @@ class VibeClassifier:
             centroids[dimension].append(np.asarray(features[indices].mean(axis=0)).ravel())
         self.centroids = {d: normalize(np.vstack(c)) for d, c in centroids.items()}
 
+    def with_lexicon(self, features, sentences: list[str]):
+        tags = [accuracy.extractor_v1(s, self.patterns) for s in sentences]
+        return hstack([features, csr_matrix(self.lexicon_binarizer.transform(tags))]).tocsr()
+
     def predict_dimensions(self, sentences: list[str]) -> list[set[str]]:
-        probabilities = self.model.predict_proba(self.vectorizer.transform(sentences))
+        features = self.with_lexicon(self.vectorizer.transform(sentences), sentences)
+        probabilities = self.model.predict_proba(features)
         return [
             {d for d, p in zip(labels.DIMENSIONS, row, strict=True) if p > self.threshold}
             for row in probabilities
