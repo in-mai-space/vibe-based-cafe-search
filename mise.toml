@@ -46,3 +46,7 @@ run = "uv run pytest"
 [tasks.llm-accuracy]
 description = "Score Extractor v1 and the LLM labels against the hand-labeled test set"
 run = "uv run cafe llm accuracy"
+
+[tasks.classifier-cv]
+description = "Cross-validate the vibe classifier on the LLM-labeled training sentences"
+run = "uv run cafe classifier cv"
