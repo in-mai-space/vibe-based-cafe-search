@@ -42,3 +42,7 @@ run = ["uv run ruff format .", "uv run ruff check --fix ."]
 description = "Run tests with pytest"
 run = "uv run pytest"
 
+
+[tasks.llm-accuracy]
+description = "Score Extractor v1 and the LLM labels against the hand-labeled test set"
+run = "uv run cafe llm accuracy"
