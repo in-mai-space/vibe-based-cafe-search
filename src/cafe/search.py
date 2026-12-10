@@ -6,7 +6,7 @@ import bm25s
 import pandas as pd
 import Stemmer
 
-from cafe.data import DATA_DIR, REVIEWS
+from cafe.data import DATA_DIR, REVIEWS, SENTENCES
 
 ROOT = Path(__file__).resolve().parents[2]
 QUERIES_FILE = ROOT / "eval" / "queries.tsv"
@@ -37,9 +37,20 @@ def load_docs_csv(path: Path) -> tuple[list[str], list[str]]:
     return docs["business_id"].tolist(), docs["text"].fillna("").tolist()
 
 
-def tokenize(texts: list[str]):
+def load_sentences(data_dir: Path = DATA_DIR) -> tuple[list[str], list[str]]:
+    """Every review sentence and the cafe it belongs to."""
+    sentences = pd.read_csv(data_dir / SENTENCES, usecols=["business_id", "sentence"])
+    sentences = sentences.dropna(subset=["sentence"])
+    return sentences["business_id"].tolist(), sentences["sentence"].tolist()
+
+
+def tokenize(texts: list[str], return_ids: bool = True):
     return bm25s.tokenize(
-        texts, stopwords="en", stemmer=Stemmer.Stemmer("english"), show_progress=False
+        texts,
+        stopwords="en",
+        stemmer=Stemmer.Stemmer("english"),
+        return_ids=return_ids,
+        show_progress=False,
     )
 
 
@@ -59,6 +70,28 @@ def bm25_search(
         for rank in range(k):
             doc_id = doc_ids[results[i, rank]]
             hits.append(Hit(query_id, doc_id, rank + 1, float(scores[i, rank])))
+    return hits
+
+
+def share_search(
+    cafe_ids: list[str], sentences: list[str], queries: dict[str, str], k: int = 5
+) -> list[Hit]:
+    """Rank cafes by the share of their sentences that match the query.
+
+    A sentence matches if it contains any query term. Scoring the share instead of the
+    total keeps cafes with thousands of reviews from ranking highly for every query.
+    """
+    retriever = bm25s.BM25()
+    retriever.index(tokenize(sentences), show_progress=False)
+    cafes = pd.Series(cafe_ids)
+
+    hits = []
+    for query_id, query in queries.items():
+        matches = pd.Series(retriever.get_scores(tokenize([query], return_ids=False)[0]) > 0)
+        share = matches.groupby(cafes).mean()
+        ranked = sorted(share.items(), key=lambda item: (-item[1], item[0]))[:k]
+        for rank, (cafe_id, score) in enumerate(ranked, start=1):
+            hits.append(Hit(query_id, cafe_id, rank, float(score)))
     return hits
 
 

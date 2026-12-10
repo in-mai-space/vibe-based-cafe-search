@@ -90,6 +90,22 @@ def bm25(
     typer.echo(f"wrote {len(hits)} lines to {output}")
 
 
+@app.command("bm25-share")
+def bm25_share(
+    output: Path = search.RUNS_DIR / "bm25_share.run",
+    queries: Path = search.QUERIES_FILE,
+    k: int = 5,
+    tag: Annotated[str, typer.Option(help="Run tag in the last column of the run file.")] = (
+        "bm25-share"
+    ),
+) -> None:
+    """Rank cafes by the share of their sentences that match the query (popularity fix)."""
+    cafe_ids, sentences = search.load_sentences()
+    hits = search.share_search(cafe_ids, sentences, search.load_queries(queries), k=k)
+    search.write_run(hits, output, run_tag=tag)
+    typer.echo(f"wrote {len(hits)} lines to {output}")
+
+
 @app.command("eval")
 def eval_command(
     qrels: Path,
