@@ -26,6 +26,10 @@ run = "uv run cafe labels sample-lexicon"
 description = "Check every sentence in the test set files has a valid label"
 run = "uv run cafe labels check"
 
+[tasks.agreement]
+description = "Compare the second labeler's labels with the test set"
+run = "uv run cafe labels agreement"
+
 [tasks.llm-sample]
 description = "Write the 500 training and 100 test sentences for LLM labeling into labels/llm/"
 run = "uv run cafe llm sample"
