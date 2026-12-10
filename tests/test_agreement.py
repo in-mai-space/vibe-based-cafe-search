@@ -8,15 +8,6 @@ def sheet(rows):
     return pd.DataFrame(rows, columns=["review_id", "sent_idx", "sentence", "label"])
 
 
-def test_parse_keeps_dimension_names_only():
-    assert agreement.parse("noise_energy: quiet, busy; pace: grab and go") == {
-        "noise_energy",
-        "pace",
-    }
-    assert agreement.parse("comfort; light") == {"comfort", "light"}
-    assert agreement.parse("none") == frozenset()
-
-
 def test_compare_scores_both_measures():
     first = sheet(
         [

@@ -1,13 +1,8 @@
 import pandas as pd
 
-from cafe import labels
+from cafe import accuracy, labels
 
 SECOND_LABELER = labels.TEST_SET_DIR / "second_labeler.csv"
-
-
-def parse(label: str) -> frozenset[str]:
-    dimensions = {part.split(":")[0].strip().lower() for part in str(label).split(";")}
-    return frozenset() if dimensions == {labels.NONE} else frozenset(dimensions)
 
 
 def load_test_labels() -> pd.DataFrame:
@@ -22,11 +17,11 @@ def compare(first: pd.DataFrame, second: pd.DataFrame) -> pd.DataFrame:
     missing = pairs[pairs["_merge"] == "left_only"]
     if len(missing):
         raise ValueError(f"{len(missing)} sentences are not in the test set: {missing.head()}")
-    first_dims = pairs["label_first"].map(parse)
-    second_dims = pairs["label_second"].map(parse)
+    scored = accuracy.correct(
+        pairs["label_first"].map(accuracy.parse), pairs["label_second"].map(accuracy.parse)
+    )
     return pairs.drop(columns="_merge").assign(
-        atmosphere_agree=first_dims.map(bool) == second_dims.map(bool),
-        exact_agree=first_dims == second_dims,
+        atmosphere_agree=scored["atmos_correct"], exact_agree=scored["exact_correct"]
     )
 
 
