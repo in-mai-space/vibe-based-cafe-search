@@ -46,7 +46,6 @@
 | `mise run check-labels` | Check every sentence has a valid label (random: `comfort; light`; lexicon: `noise_energy: quiet, busy; pace: grab and go` using words from `lexicon.json`; or `none`) |
 | `mise run llm-sample` | Write 500 training sentences (none from the test set) and the 100 test sentences into `labels/llm/` |
 | `mise run llm-accuracy` | Score Extractor v1 and the LLM labels against the 100 hand-labeled test sentences: atmosphere vs none, and exact dimensions, overall and by sample (see `labels/llm/accuracy.md`) |
-| `mise run classifier-cv` | Cross-validate the TF-IDF + logistic regression classifier on the 500 LLM-labeled training sentences: atmosphere vs none, exact dimensions, and how often the tag expansion rule picks the LLM's vibe word |
 | `mise run lint` | Find code problems (ruff) |
 | `mise run format` | Auto-format code (ruff) |
 | `mise run test` | Run tests (pytest) |
@@ -54,5 +53,4 @@
 | `uv run cafe eval eval/example.qrels runs/bm25.run` | P@5 (grades 1–2 relevant), P@5-strict (grade 2 only) and nDCG@5, per query and on average, for one or more run files |
 | `uv run cafe judging sheets` | Pool both runs' top 5 per query, drop cafes already in `eval/example.qrels`, and write one workbook per judge to `judging/` |
 | `uv run cafe judging collect judging/*.xlsx` | Read the labels back, add the existing ones, and write `eval/qrels.txt` |
-| `uv run cafe classifier predict "The couches by the fireplace are lovely."` | Train the classifier and print each sentence's dimensions and the vibe term Extractor v2 would add |
 | `uv run cafe --help` | List all `cafe` CLI commands |
