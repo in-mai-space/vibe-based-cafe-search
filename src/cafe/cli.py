@@ -114,6 +114,7 @@ def eval_command(
 ) -> None:
     """Compute P@k (grades 1-2), P@k-strict (grade 2 only) and nDCG@k for each run file."""
     judgments = evaluate.read_qrels(qrels)
+    means = {}
     for run_path in runs:
         scores = evaluate.evaluate(judgments, evaluate.read_run(run_path), k)
         metrics = list(next(iter(scores.values())))
@@ -122,6 +123,14 @@ def eval_command(
         rows = {**scores, "mean": evaluate.mean_scores(scores)}
         for query_id, s in rows.items():
             typer.echo(f"{query_id:>6}" + "".join(f"  {s[m]:>10.3f}" for m in metrics))
+        means[run_path.name] = rows["mean"]
+
+    if len(means) > 1:
+        width = max(len(name) for name in means)
+        typer.echo("\nall systems (mean over queries)")
+        typer.echo(f"{'run':<{width}}" + "".join(f"  {m:>10}" for m in metrics))
+        for name, s in means.items():
+            typer.echo(f"{name:<{width}}" + "".join(f"  {s[m]:>10.3f}" for m in metrics))
 
 
 @data_app.command()
