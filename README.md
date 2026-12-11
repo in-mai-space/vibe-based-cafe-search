@@ -57,6 +57,8 @@
 | `uv run cafe bm25 --docs extractor_v2_docs.csv --output runs/bm25_extractor_v2.run --tag bm25-extractor-v2` | BM25 over the Extractor v2 documents (run `mise run extractor-v2` first) |
 | `uv run cafe bm25-share` | Popularity fix: rank cafes by the share of their sentences that match the query instead of the total, and write `runs/bm25_share.run` |
 | `uv run cafe eval eval/example.qrels runs/bm25.run` | P@5 (grades 1–2 relevant), P@5-strict (grade 2 only) and nDCG@5, per query and on average, for one or more run files |
+| `uv run cafe eval eval/qrels.txt runs/*.run > eval/results_a.txt` | Score every system against round 1 + round 2 labels; with more than one run it ends with an all-systems table of the means |
+| `uv run cafe judging collect judging/round2/*.xlsx --judged eval/qrels.txt` | Add the round 2 labels to `eval/qrels.txt` |
 | `uv run cafe judging sheets` | Pool both runs' top 5 per query, drop cafes already in `eval/example.qrels`, and write one workbook per judge to `judging/` |
 | `uv run cafe judging collect judging/*.xlsx` | Read the labels back, add the existing ones, and write `eval/qrels.txt` |
 | `uv run cafe classifier predict "The couches by the fireplace are lovely."` | Train the classifier and print each sentence's dimensions and the vibe term Extractor v2 would add |
