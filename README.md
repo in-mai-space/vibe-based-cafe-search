@@ -47,6 +47,8 @@
 | `mise run agreement` | Atmosphere-vs-none and exact-dimension agreement between `labels/test_set/second_labeler.csv` and the test set, plus every disagreement |
 | `mise run llm-sample` | Write 500 training sentences (none from the test set) and the 100 test sentences into `labels/llm/` |
 | `mise run llm-accuracy` | Score Extractor v1 and the LLM labels against the 100 hand-labeled test sentences: atmosphere vs none, and exact dimensions, overall and by sample (see `labels/llm/accuracy.md`) |
+| `mise run classifier-accuracy` | Score Extractor v1, the LLM labels and the classifier (trained on the 500 LLM-labeled sentences) on the 100 hand-labeled test sentences (see `labels/classifier/accuracy.md`) |
+| `mise run classifier-experiments` | Cross-validate the classifier on the training sentences without the Extractor v1 inputs, at other cutoffs, and on smaller training sets (about a minute) |
 | `mise run classifier-cv` | Cross-validate the TF-IDF + logistic regression classifier on the 500 LLM-labeled training sentences: atmosphere vs none, exact dimensions, and how often the tag expansion rule picks the LLM's vibe word |
 | `mise run lint` | Find code problems (ruff) |
 | `mise run format` | Auto-format code (ruff) |

@@ -206,7 +206,10 @@ def labels_agreement(second: Path = agreement.SECOND_LABELER) -> None:
 @llm_app.command("accuracy")
 def llm_accuracy() -> None:
     """Score Extractor v1 and the LLM labels against the hand-labeled test set."""
-    table = accuracy.accuracy_table(accuracy.predictions(), ["extractor_v1", "llm"])
+    echo_accuracy(accuracy.accuracy_table(accuracy.predictions(), ["extractor_v1", "llm"]))
+
+
+def echo_accuracy(table) -> None:
     typer.echo(f"{'tagger':<13} {'sample':<8} {'n':>4}  {'atmos vs none':>13}  {'exact dims':>10}")
     for row in table.itertuples():
         typer.echo(
@@ -230,6 +233,25 @@ def classifier_cv(folds: int = classifier.FOLDS) -> None:
     typer.echo(f"  atmosphere vs none  {scores['atmosphere_vs_none']:.0%}")
     typer.echo(f"  exact dimensions    {scores['exact_dimensions']:.0%}")
     typer.echo(f"  vibe term           {scores['vibe_term']:.0%}")
+
+
+@classifier_app.command("accuracy")
+def classifier_accuracy() -> None:
+    """Score Extractor v1, the LLM labels and the classifier on the 100 test sentences."""
+    rows = classifier.test_set_predictions()
+    echo_accuracy(accuracy.accuracy_table(rows, ["extractor_v1", "llm", "classifier"]))
+
+
+@classifier_app.command("experiments")
+def classifier_experiments() -> None:
+    """Cross-validate other settings: no Extractor v1 inputs, other cutoffs, less training data."""
+    table = classifier.experiments(classifier.load_training())
+    typer.echo(f"{'experiment':<24} {'atmos vs none':>13}  {'exact dims':>10}  {'same as v1':>10}")
+    for row in table.itertuples():
+        typer.echo(
+            f"{row.experiment:<24} {row.atmosphere_vs_none:>13.0%}  "
+            f"{row.exact_dimensions:>10.0%}  {row.same_as_extractor_v1:>10.0%}"
+        )
 
 
 @classifier_app.command("predict")

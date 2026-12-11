@@ -61,3 +61,16 @@ def test_load_training_rejects_test_sentences(tmp_path, monkeypatch):
     ).to_csv(path, index=False)
     with pytest.raises(ValueError, match="1 training sentences are in the test set"):
         classifier.load_training(path)
+
+
+def test_test_set_predictions_adds_classifier_dimensions(monkeypatch, model):
+    rows = pd.DataFrame({"sentence": ["Loud and noisy crowd.", "Great bagels."]})
+    monkeypatch.setattr(classifier.accuracy, "predictions", lambda: rows.copy())
+    predicted = classifier.test_set_predictions(model)
+    assert predicted["classifier"].tolist() == model.predict_dimensions(rows["sentence"].tolist())
+
+
+def test_without_lexicon_inputs_uses_words_only():
+    model = VibeClassifier(use_lexicon=False).fit(SENTENCES, LABELS)
+    features = model.vectorizer.transform(SENTENCES)
+    assert model.with_lexicon(features, SENTENCES).shape == features.shape
