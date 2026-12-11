@@ -68,3 +68,9 @@ def test_test_set_predictions_adds_classifier_dimensions(monkeypatch, model):
     monkeypatch.setattr(classifier.accuracy, "predictions", lambda: rows.copy())
     predicted = classifier.test_set_predictions(model)
     assert predicted["classifier"].tolist() == model.predict_dimensions(rows["sentence"].tolist())
+
+
+def test_without_lexicon_inputs_uses_words_only():
+    model = VibeClassifier(use_lexicon=False).fit(SENTENCES, LABELS)
+    features = model.vectorizer.transform(SENTENCES)
+    assert model.with_lexicon(features, SENTENCES).shape == features.shape

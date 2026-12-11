@@ -54,8 +54,9 @@ def load_training(path: Path = llm_labels.TRAIN_SENTENCES) -> pd.DataFrame:
 
 
 class VibeClassifier:
-    def __init__(self, c: float = C, threshold: float = THRESHOLD):
+    def __init__(self, c: float = C, threshold: float = THRESHOLD, use_lexicon: bool = True):
         self.threshold = threshold
+        self.use_lexicon = use_lexicon
         self.vectorizer = TfidfVectorizer(sublinear_tf=True, ngram_range=NGRAMS)
         self.patterns = accuracy.dimension_patterns(labels.load_lexicon())
         self.lexicon_binarizer = MultiLabelBinarizer(classes=labels.DIMENSIONS).fit([])
@@ -87,6 +88,8 @@ class VibeClassifier:
         self.centroids = {d: normalize(np.vstack(c)) for d, c in centroids.items()}
 
     def with_lexicon(self, features, sentences: list[str]):
+        if not self.use_lexicon:
+            return features
         tags = [accuracy.extractor_v1(s, self.patterns) for s in sentences]
         return hstack([features, csr_matrix(self.lexicon_binarizer.transform(tags))]).tocsr()
 
@@ -116,7 +119,9 @@ def train(path: Path = llm_labels.TRAIN_SENTENCES) -> VibeClassifier:
     return VibeClassifier().fit(data["sentence"].tolist(), data["label"].tolist())
 
 
-def cross_validate(data: pd.DataFrame, folds: int = FOLDS, seed: int = labels.SEED) -> dict:
+def cross_validate(
+    data: pd.DataFrame, folds: int = FOLDS, seed: int = labels.SEED, **model_args
+) -> dict:
     """K-fold scores on the training sentences: the two accuracy measures and vibe-term accuracy.
 
     Vibe-term accuracy counts, for each dimension the LLM labeled with words, whether the
@@ -128,7 +133,7 @@ def cross_validate(data: pd.DataFrame, folds: int = FOLDS, seed: int = labels.SE
     term_hits, term_total = 0, 0
     splits = KFold(folds, shuffle=True, random_state=seed).split(sentences)
     for train_idx, test_idx in splits:
-        model = VibeClassifier().fit(
+        model = VibeClassifier(**model_args).fit(
             [sentences[i] for i in train_idx], [label_strings[i] for i in train_idx]
         )
         held_out = [sentences[i] for i in test_idx]
@@ -141,11 +146,14 @@ def cross_validate(data: pd.DataFrame, folds: int = FOLDS, seed: int = labels.SE
                     term_total += 1
                     term_hits += model.nearest_term(dimension, row.toarray().ravel()) in picked
     scored = accuracy.correct(gold, predicted)
+    patterns = accuracy.dimension_patterns(labels.load_lexicon())
+    extractor = pd.Series([accuracy.extractor_v1(s, patterns) for s in sentences])
     return {
         "n": len(data),
         "atmosphere_vs_none": scored["atmos_correct"].mean(),
         "exact_dimensions": scored["exact_correct"].mean(),
         "vibe_term": term_hits / term_total,
+        "same_as_extractor_v1": (predicted == extractor).mean(),
     }
 
 
@@ -158,3 +166,26 @@ def test_set_predictions(model: VibeClassifier | None = None) -> pd.DataFrame:
     model = model or train()
     rows["classifier"] = model.predict_dimensions(rows["sentence"].tolist())
     return rows
+
+
+CUTOFFS = [0.3, 0.4, 0.5, 0.6, 0.7, 0.8]
+TRAINING_SIZES = [100, 200, 300, 400]
+SUBSETS = 5
+
+
+def experiments(data: pd.DataFrame) -> pd.DataFrame:
+    """Cross-validated checks of the classifier's settings, on the training sentences only.
+
+    Without the Extractor v1 inputs, at each cutoff, and on random subsets of the training
+    sentences (averaged over `SUBSETS` draws) to see whether more data would help.
+    """
+    rows = [{"experiment": "current settings", **cross_validate(data)}]
+    rows.append({"experiment": "no Extractor v1 inputs", **cross_validate(data, use_lexicon=False)})
+    for cutoff in CUTOFFS:
+        rows.append({"experiment": f"cutoff {cutoff}", **cross_validate(data, threshold=cutoff)})
+    for size in TRAINING_SIZES:
+        draws = pd.DataFrame(
+            cross_validate(data.sample(size, random_state=k), seed=k) for k in range(SUBSETS)
+        )
+        rows.append({"experiment": f"{size} sentences", **draws.mean().to_dict()})
+    return pd.DataFrame(rows)

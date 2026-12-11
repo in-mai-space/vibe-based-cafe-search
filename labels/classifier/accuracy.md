@@ -86,7 +86,8 @@ a word outside the lexicon almost never can.
 On this test set the classifier is a small improvement on Extractor v1 (+2 points on both
 measures, all from the lexicon sample), not a cheap stand-in for the LLM. Its settings are not
 the cause. We checked each option with 5-fold cross-validation on the 500 training sentences,
-scored against the LLM's labels, without touching the test set:
+scored against the LLM's labels, without touching the test set (reproduce with
+`mise run classifier-experiments`):
 
 - **Dropping the Extractor v1 inputs** makes it much worse: atmosphere vs none falls from 87%
   to 62% and exact dimensions from 74% to 56%. With 500 examples the words alone carry too
@@ -94,9 +95,9 @@ scored against the LLM's labels, without touching the test set:
 - **Lowering the cutoff** catches more words like "cute" but adds more wrong dimensions than
   right ones: exact dimensions falls from 74% at 0.7 to 72% at 0.5 and 66% at 0.3. The current
   cutoff is about the best.
-- **More training data** of the same kind barely helps: exact dimensions rises from 71% with
-  100 sentences to 74% at 300 and stays there at 400 and 500. With more data the model agrees
-  with Extractor v1 more often (93% → 97%), not less.
+- **More training data** of the same kind barely helps: on random subsets of the training
+  sentences, exact dimensions is 72% with 100 sentences and 73–74% from 200 to 500. With more
+  data the model agrees with Extractor v1 more often (91% → 97%), not less.
 
 The limit is the kind of model. A bag-of-words classifier can only learn a paraphrase like
 "cute" or "packed" from many sentences containing that exact word, and the lexicon already

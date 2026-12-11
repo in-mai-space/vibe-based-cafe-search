@@ -62,3 +62,7 @@ run = "uv run cafe classifier cv"
 [tasks.classifier-accuracy]
 description = "Score Extractor v1, the LLM labels and the classifier on the hand-labeled test set"
 run = "uv run cafe classifier accuracy"
+
+[tasks.classifier-experiments]
+description = "Cross-validate the classifier without the Extractor v1 inputs, at other cutoffs, and with less data"
+run = "uv run cafe classifier experiments"

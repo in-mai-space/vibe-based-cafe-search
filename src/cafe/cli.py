@@ -242,6 +242,18 @@ def classifier_accuracy() -> None:
     echo_accuracy(accuracy.accuracy_table(rows, ["extractor_v1", "llm", "classifier"]))
 
 
+@classifier_app.command("experiments")
+def classifier_experiments() -> None:
+    """Cross-validate other settings: no Extractor v1 inputs, other cutoffs, less training data."""
+    table = classifier.experiments(classifier.load_training())
+    typer.echo(f"{'experiment':<24} {'atmos vs none':>13}  {'exact dims':>10}  {'same as v1':>10}")
+    for row in table.itertuples():
+        typer.echo(
+            f"{row.experiment:<24} {row.atmosphere_vs_none:>13.0%}  "
+            f"{row.exact_dimensions:>10.0%}  {row.same_as_extractor_v1:>10.0%}"
+        )
+
+
 @classifier_app.command("predict")
 def classifier_predict(sentences: list[str]) -> None:
     """Train on the LLM labels and print each sentence's dimensions and vibe terms."""
