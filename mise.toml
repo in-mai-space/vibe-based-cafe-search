@@ -58,3 +58,7 @@ run = "uv run cafe llm accuracy"
 [tasks.classifier-cv]
 description = "Cross-validate the vibe classifier on the LLM-labeled training sentences"
 run = "uv run cafe classifier cv"
+
+[tasks.classifier-accuracy]
+description = "Score Extractor v1, the LLM labels and the classifier on the hand-labeled test set"
+run = "uv run cafe classifier accuracy"

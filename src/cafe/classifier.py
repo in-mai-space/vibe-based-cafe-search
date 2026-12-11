@@ -147,3 +147,14 @@ def cross_validate(data: pd.DataFrame, folds: int = FOLDS, seed: int = labels.SE
         "exact_dimensions": scored["exact_correct"].mean(),
         "vibe_term": term_hits / term_total,
     }
+
+
+def test_set_predictions(model: VibeClassifier | None = None) -> pd.DataFrame:
+    """The 100 test sentences with gold, Extractor v1, LLM and classifier dimensions (Ticket 11).
+
+    The classifier is trained on the 500 LLM-labeled training sentences only.
+    """
+    rows = accuracy.predictions()
+    model = model or train()
+    rows["classifier"] = model.predict_dimensions(rows["sentence"].tolist())
+    return rows
